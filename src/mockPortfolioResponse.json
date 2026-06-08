@@ -1,0 +1,2095 @@
+[
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "Water Tracker Mobile App",
+        "project_name_ru": "Мобильное приложение Water Tracker",
+        "description": "💧 Daily water intake tracking\n🎯 Personalized daily water intake goal\n📊 Progress visualization with a water level indicator\n⏰ Reminders to drink water\n🥤 Quick water intake logging using preset volume templates\n🧾 History of all daily water intake records\n🌡️ Display of air temperature and user location\n👤 User profile with gender, age, height, and weight settings\n📈 Activity level and daily water goal configuration\n🔔 Sound notification management",
+        "description_ru": "💧 Отслеживание ежедневного потребления воды\n🎯 Индивидуальная дневная норма воды\n📊 Визуализация прогресса заполнением водного индикатора\n⏰ Напоминания о необходимости пить воду\n🥤 Быстрое добавление объёма воды по готовым шаблонам\n🧾 История всех записей потребления воды за день\n🌡️ Отображение температуры воздуха и локации пользователя\n👤 Профиль пользователя с настройками пола, возраста, роста и веса\n📈 Настройка уровня активности и дневной нормы воды\n🔔 Управление звуковыми уведомлениями",
+        "link": "https://youtu.be/HX7sftQXxzA",
+        "price": "2000$",
+        "general_photo": "/api/static/projects/164/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/164/1.jpeg"
+        ]
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype device for sports shooting training, allowing to measure the barrel deflection angle at the moment of shot, based on muzzle flash and shot sound",
+        "project_name_ru": "Прототип устройства для обучения спортивной стрельбе, позволяющий измерять угол отклонения ствола при выстреле, опираясь на вспышку и звук выстрела",
+        "description": "🖥️ Admin Panel:\n • 🔐 Access settings\n • 🛠️ Debug information\n • 📄 System logs\n • 📊 Sensor data visualization: \n • MPU-6050 - gyroscope and accelerometer sensor \n • INMP441 - omnidirectional microphone sensor \n • TEMT6000 - ambient light sensor\n\n📱 Android application for viewing and analyzing data:\n • Vertical barrel deflection\n • Horizontal barrel deflection\n • Bullet trajectory\n • Recoil dispersion\n • Precision ellipse\n\n🔗 API interface for sending data to Big Data database and Android application \n📶 WiFi hotspot + interface for connecting to WiFi network \n🔄 OTA firmware update \n📡 TCP/IP protocols for integration into custom infrastructure",
+        "description_ru": "🖥️ Админ панель:\n •  🔐 Настройки доступа\n •  🛠️ Отладочная информация\n •  📄 Логи системы\n •  📊 Визуализация показаний с датчиков:\n• MPU-6050 - датчик с гироскопом и акселерометром\n• INMP441 - датчик всенаправленного микрофона\n• TEMT6000 - датчик освещенности\n\n📱 Приложение для Android для просмотра и анализа данных:\n• Вертикальное отклонение ствола\n• Горизонтальное отклонение ствола\n• Траектория пули\n• Рассеивание отдачи\n• Эллипс точности\n\n🔗 API интерфейс для отправки данных в Big Data-базу данных и приложение Android\n📶 WIFI hotspot + интерфейс подключения к WIFI сети\n🔄 OTA обновление прошивки\n📡 Протоколы TCP/IP для интеграции в кастомную инфраструктуру",
+        "link": "https://youtu.be/ryk4gKQPLZ0",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/163/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/163/1.jpeg"
+        ]
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype wearable device for collecting data on jumps and rotations of figure skaters",
+        "project_name_ru": "Прототип носимого устройства для сбора данных о прыжках и вращениях фигуристов",
+        "description": "🖥️ Admin Panel: \n• 🔐 Access settings \n• 🛠️ Debug information \n• 📄 System logs \n• 📊 Sensor data visualization: \n• MPU-6050 - gyroscope and accelerometer module for measuring jump height, air time and rotation count\n\n📱 Android application for viewing and analyzing training data: \n• Jump height (m / cm) \n• Air time (s) \n• Number of rotations (REV) \n• Jump history with graphs\n\n🔗 API interface for sending data to Big Data database and Android application 📶 WIFI hotspot + interface for connecting to WIFI network \n🔄 OTA firmware update \n📡 MQTT, TCP/IP protocols for integration into custom infrastructure",
+        "description_ru": "🖥️ Админ панель:\n •  🔐 Настройки доступа\n •  🛠️ Отладочная информация\n •  📄 Логи системы\n •  📊 Визуализация показаний датчика:\n  • MPU-6050 - модуль с гироскопом и акселерометром для измерения высоты прыжка, времени в воздухе и количества вращений\n\n📱 Приложение для Android для просмотра и анализа данных тренировок:\n •  Высота прыжка (м / см)\n •  Время в воздухе (с)\n •  Количество оборотов (REV)\n •  История прыжков с графиками\n\n🔗 API интерфейс для отправки данных в Big Data-базу данных и приложение Android\n📶 WIFI hotspot + интерфейс подключения к WIFI сети\n🔄 OTA обновление прошивки\n📡 Протоколы MQTT, TCP/IP для интеграции в кастомную инфраструктуру",
+        "link": "https://youtu.be/G2n3leER6ss",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/162/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/162/1.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for the QR Pay service",
+        "project_name_ru": "Лендинг для сервиса QR Pay",
+        "description": "👋 Introduces the features of the QR Pay service\n🌐 Multilingual interface\n📱 Mobile-optimized version",
+        "description_ru": "👋 Знакомит с возможностями сервиса QR Pay\n🌐 Мультиязычный интерфейс \n📱 Адаптированная мобильная версия",
+        "link": "https://youtu.be/Nh_PluJ4q80",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/161/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/161/1.jpeg",
+            "/api/static/projects/161/2.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for the TerraPay payment system",
+        "project_name_ru": "Лендинг для платежной системы TerraPay",
+        "description": "👋 Introduces the capabilities of the TerraPay payment system\n📋 Registration to start accepting payments\n🌍 Multilingual interface\n📱 Mobile-optimized version",
+        "description_ru": "👋 Знакомит с возможностями платёжной системы TerraPay\n📋 Регистрация для начала приёма платежей\n🌍 Мультиязычный интерфейс \n📱 Адаптированная мобильная версия",
+        "link": "https://youtu.be/mNa215GASpk",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/160/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/160/1.jpeg",
+            "/api/static/projects/160/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram bot Thai Job Bot",
+        "project_name_ru": "Telegram-бот Thai Job Bot",
+        "description": "📸 Job search in Thailand for photographers and models\n📡 Collects job posts from public Facebook sources\n🎯 Filter by profession and city\n🔔 Notifications about new jobs\n📊 View current settings\n🧹 Clear filters\n🛑 Start and stop search\n💳 Pricing plans section\n💬 Customer support",
+        "description_ru": "📸 Поиск работы в Таиланде для фотографов и моделей\n📡 Сбор вакансий из открытых источников Facebook\n🎯 Фильтр по специальности и городу\n🔔 Уведомления о новых вакансиях\n📊 Просмотр текущих настроек\n🧹 Очистка фильтра\n🛑 Запуск и остановка поиска\n💳 Раздел тарифов\n💬 Техподдержка",
+        "link": "https://youtu.be/D73Y7pMtv48",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/159/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/159/1.jpeg",
+            "/api/static/projects/159/2.jpeg",
+            "/api/static/projects/159/3.jpeg"
+        ]
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype device for a vehicle rental system",
+        "project_name_ru": "Прототип устройства для системы аренды транспортных средств",
+        "description": "🔧 Access control for vehicles without internet via Bluetooth with encryption\n🖥️ Admin panel:\n    🔐 Access settings\n    🛠️ Debug information\n    📄 System logs\n    📶 Connection via Wi-Fi and Bluetooth\n🔗 API interface\n🌐 Wi-Fi hotspot and interface for connecting to a Wi-Fi network\n🔄 OTA firmware updates\n📡 Support for MQTT, TCP/IP, and BLE protocols for integration into custom infrastructure",
+        "description_ru": "🔧 Управление доступом к транспорту без интернета через Bluetooth с шифрованием\n\n🖥️ Админ панель:\n    🔐 Настройки доступа\n    🛠️ Отладочная информация\n    📄 Логи системы\n    📶 Подключение по Wi-Fi и Bluetooth\n\n🔗 API интерфейс \n📶 WIFI hotspot + интерфейс подключение к WIFI сети\n🔄 OTA обновление прошивки\n📡 Протоколы MQTT, TCP/IP и BLE для интеграции в кастомную инфраструктуру",
+        "link": "https://youtu.be/TqVsMNYpA7I",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/158/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/158/1.jpeg"
+        ]
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype of an Environmental Data Collection Device",
+        "project_name_ru": "Прототип экологического устройства для сбора данных",
+        "description": "Collection Device\n🖥️ Admin Panel:\n    🔐 Access settings\n    🛠️ Debug information\n    📄 System logs\n    📊 Sensor data visualization:\n • BME688 — temperature, humidity, pressure, and gas sensor\n • LTR390 — ambient light and ultraviolet radiation sensor\n\n🔗 API interface for sending data to a Big Data database\n📶 Wi-Fi hotspot and interface for connecting to a Wi-Fi network\n🔄 OTA firmware updates\n📡 Support for MQTT and TCP/IP protocols for integration into custom infrastructure\n🏠 Compatible with Home Assistant, allowing users to create custom device behavior scenarios based on external sensor readings.",
+        "description_ru": "🖥️ Админ панель:\n    🔐 Настройки доступа\n    🛠️ Отладочная информация\n    📄 Логи системы\n    📊 Визуализация показаний датчиков: \n• BME688 - датчик температуры, влажности, давления и газа\n• LTR390 - датчик окружающего освещения и ультрафиолетового излучения\n\n🔗 API интерфейс для отправки данных в Big Data-базу данных\n📶 WIFI hotspot + интерфейс подключение к WIFI сети\n🔄 OTA обновление прошивки\n📡 Протоколы MQTT, TCP/IP для интеграции в кастомную инфраструктуру\n🏠 Совместим с Home Assistant, что позволяет создавать собственный сценарий поведения устройства исходя из внешних показаний",
+        "link": "https://youtu.be/oN4O5UFQyXw",
+        "price": "3 000 $",
+        "general_photo": "/api/static/projects/157/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/157/1.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Online Medical Consultation Platform",
+        "project_name_ru": "Платформа для онлайн‑консультаций с врачами",
+        "description": "🩺 Create separate cases by symptoms with a full history of consultations and message threads\n💬 Secure chats with doctors and video consultations\n📁 Document storage linked to specific cases\n📅 Consultation scheduling with a calendar view (daily and monthly)\n💰 Purchase history with the ability to download receipts\n⚙️ Profile settings, notifications, currency, and time zone preferences",
+        "description_ru": "🩺 Создание отдельных дел по симптомам с историей обращений и перепиской\n💬 Защищённые чаты с врачами и видеоконсультации\n📁 Хранение документов, привязанных к конкретным делам\n📅 Расписание консультаций в календаре по дням и месяцам\n💰 История покупок с возможностью скачать чеки\n⚙️ Настройки профиля, уведомлений, валюты и часового пояса",
+        "link": "https://youtu.be/X5GZVj-a4a4",
+        "price": "10 000 $",
+        "general_photo": "/api/static/projects/156/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/156/1.jpeg",
+            "/api/static/projects/156/2.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Platform for Online Patient Consultations and Medical Practice Management",
+        "project_name_ru": "Платформа для онлайн‑консультаций с пациентами и ведения врачебной практики",
+        "description": "🩺 Consultation management with status filters: new, confirmed, completed\n📋 Professional doctor profile: specialty, years of experience, education, workplaces, documents\n💬 Secure chat with patients within each case and video consultations\n📁 Access to patient questionnaires and documents linked to a specific case\n📅 Appointment scheduling with a calendar view (daily and monthly)\n⚙️ Profile settings, notifications, currency, and time zone preferences\n📝 Create custom questionnaires for collecting medical history\n🔄 Automatic and manual consultation intake modes\n⏰ Work schedule planner",
+        "description_ru": "🩺 Управление консультациями с фильтрами по статусам: новые, подтверждённые, завершённые\n📋 Профессиональный профиль врача: специальность, стаж, образование, места работы, документы\n💬 Защищённый чат с пациентами внутри каждого дела и видеовстречи\n📁 Доступ к опросным листам и документам пациента, привязанным к конкретному обращению\n📅 Расписание приёмов в календаре по дням и месяцам\n⚙️ Настройки профиля, уведомлений, валюты и часового пояса\n📝 Создание собственных опросных листов для сбора анамнеза\n🔄 Автоматический и ручной режим приёма консультаций\n⏰ Планировщик рабочего времени",
+        "link": "https://youtu.be/sjyp3JB489c",
+        "price": "10 000 $",
+        "general_photo": "/api/static/projects/155/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/155/1.jpeg",
+            "/api/static/projects/155/2.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Custom API for generating card-based payments for Multitransfer.ru",
+        "project_name_ru": "Кастомное API для генерации платежей с помощью банковских карт для Multitransfer.ru",
+        "description": "🌍 Country selection with conversion to the required currency\n🤖 Automatic CAPTCHA solving in the background while the user fills in details\n📄 Collection of recipient data to properly generate the transfer\n🔗 Generation of a link for SMS code entry\n⚙️ Fully autonomous integration operating independently of Multitransfer.ru",
+        "description_ru": "🌍 Выбор страны для перевода в нужную валюту\n🤖 Автоматическое решение капчи в фоне, пока пользователь заполняет данные\n📄 Сбор данных о получателе для формирования перевода\n🔗 Генерация ссылки для ввода смс\n⚙️ Полностью автономная интеграция, работающая независимо от Multitransfer.ru",
+        "link": "https://youtu.be/L_kgD-HCvGA",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/154/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/154/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Support Bot for Projects",
+        "project_name_ru": "Telegram-бот техподдержки проектов",
+        "description": "🎫 Automatic ticket creation from client inquiries\n📂 Ticket assignment to a project\n🤖 Interaction via a dedicated support bot for clients\n💬 Convenient conversations directly in Telegram, without external services\n📊 Display of dialogue statuses (new / closed)\n🧾 Conversation history for each request\n🔔 Notifications about new messages and status changes\n✅ Manual or automatic ticket closure\n♻️ Ability to reopen a closed ticket\n📎 Support for multiple projects within a single bot",
+        "description_ru": "🎫 Автоматическое создание тикетов из обращений клиентов\n📂 Привязка тикетов к проекту\n🤖 Работа через отдельного support-бота для клиентов\n💬 Удобный диалог внутри Telegram без внешних сервисов\n📊 Отображение статусов диалогов (новый / закрыт)\n🧾 История переписки по каждому обращению\n🔔 Уведомления о новых сообщениях и изменениях статуса\n✅ Закрытие диалога вручную или автоматически\n♻️ Возможность повторного открытия закрытого тикета\n📎 Поддержка нескольких проектов в одном боте",
+        "link": "https://youtu.be/gAIJowat1mM",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/153/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/153/1.jpeg",
+            "/api/static/projects/153/2.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Custom API for generating QR code payments via elecsnet.ru",
+        "project_name_ru": "Кастомное API для генерации платежей по QR-кодам через elecsnet.ru",
+        "description": "🌍 Country selection for transfers\n📄 Collection of recipient data to create a transfer\n🔗 Obtaining a QR code link for the transfer\n⚙️ Fully autonomous integration operating independently of elecsnet.ru",
+        "description_ru": "🌍 Выбор страны для перевода \n📄 Сбор данных о получателе для формирования перевода\n🔗  Получение ссылки на QR-код для перевода\n⚙️ Полностью автономная интеграция, работающая независимо от elecsnet.ru",
+        "link": "https://youtu.be/wu3S48OwaIs",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/152/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/152/1.jpeg"
+        ]
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype of a Smart PDU Device",
+        "project_name_ru": "Прототип смарт pdu устройства",
+        "description": "🖥️ Admin Panel:\n • 🔐 Access control settings\n • 🛠️ Debug information\n • 📄 System logs\n • 📊 Visualization of data from wireless temperature and humidity sensors, as well as power parameters (current, power consumption, frequency, etc.)\n • 🔌 Relay control\n🔗 API interface for interaction with the PDU\n📶 Wi-Fi hotspot + Wi-Fi network connection interface\n🔄 OTA firmware updates\n📟 Display with telemetry and system information\n📡 MQTT and TCP/IP protocols for integration into custom infrastructure\n🏠 Compatible with Home Assistant, enabling custom device behavior scenarios based on external data",
+        "description_ru": "🖥️ Админ панель:\n    🔐 Настройки доступа\n    🛠️ Отладочная информация\n    📄 Логи системы\n    📊 Визуализация показаний беспроводных датчиков температуры и влажности, а также электропитания (сила тока, потребляемая мощность, герцы и тд)\n    🔌 Управления реле\n🔗 API интерфейс для взаимодействия с pdu\n📶 WIFI hotspot + интерфейс подключение к WIFI сети\n🔄 OTA обновление прошивки\n📟 Дисплей с выводом телеметрии и информации\n📡 Протоколы MQTT, TCP/IP для интеграции в кастомную инфраструктуру\n🏠 Совместим с Home Assistant, что позволяет создавать собственный сценарий поведения устройства исходя из внешних показаний",
+        "link": "https://youtu.be/j20Gf73eteg",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/151/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Hardware development and microcontroller programming",
+        "category_ru": "Разработка оборудования и программирование микроконтроллеров",
+        "project_name": "Prototype of a QR Visualization System Based on a Microcontroller",
+        "project_name_ru": "Прототип системы визуализации QR на базе микроконтроллера",
+        "description": "🖥️ Admin Panel:\n • 🔐 Access control settings\n • 🛠️ Debug information\n • 📄 System logs\n • 🔗 API interface for QR display\n📶 Wi-Fi hotspot + Wi-Fi network connection interface\n🔄 OTA firmware updates\n📡 MQTT ready",
+        "description_ru": "🖥️ Админ панель:\n    🔐 Настройка доступа\n    🛠️ Отладочная информация\n    📄 Логи системы\n    🔗 API интерфейс для показа QR\n📶 Wi-Fi hotspot + интерфейс подключения к Wi-Fi сети\n🔄 OTA обновление прошивки\n📡 MQTT ready",
+        "link": "https://youtu.be/uWxytbV7zow",
+        "price": "400 $",
+        "general_photo": "/api/static/projects/150/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Mini App PS Store",
+        "project_name_ru": "Telegram Mini App PS Store",
+        "description": "🎮 Direct access to the PlayStation Store game catalog via a Telegram mini app\n📁 Game catalog with navigation by categories and regions\nℹ️ Detailed game page with description, publisher, genres, release date, add-ons, and supported platforms\n🔍 Game search by title with built-in filters\n💰 Game pricing displayed based on the selected region\n❤️ Add games to favorites\n🛒 Shopping cart with checkout functionality\n📥 Pre-orders for upcoming releases\n🧾 Option to purchase PlayStation account registration\n📩 Telegram notifications about order confirmation and purchase details\n💬 Communication with an administrator after placing an order",
+        "description_ru": "🎮 Прямой доступ к каталогу игр PlayStation Store через Telegram mini app\n📁 Каталог игр с навигацией по категориям и регионам\nℹ️ Подробная карточка игры с описанием, издателем, жанрами, датой релиза, дополнениями и поддерживаемыми платформами\n🔍 Поиск игр по названию и встроенным фильтрам\n💰 Отображение стоимости игры в зависимости от выбранного региона\n❤️ Добавление игр в избранное \n🛒 Корзина с возможностью оформления заказа\n📥 Оформление предзаказов на будущие релизы\n🧾 Возможность покупки регистрации аккаунта PlayStation\n📩 Уведомления о принятии заказа и деталях покупки в Telegram\n💬 Связь с администратором после оформления заказа",
+        "link": "https://youtu.be/Z40NZlqpyFs",
+        "price": "5 000 $",
+        "general_photo": "/api/static/projects/149/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/149/2.jpeg",
+            "/api/static/projects/149/1.jpeg",
+            "/api/static/projects/149/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Mini App Admin panel for managing custom relay boards",
+        "project_name_ru": "Telegram Mini App Админ-панель для управления кастомными платами реле",
+        "description": "🔌 Control of relay modules: turning channels on/off, monitoring power consumption, and running trigger-based scenarios\n🌐 Dedicated API for direct interaction with relay boards\n👤 Login and registration via Telegram or email\n📡 Real-time monitoring of relay readings\n📦 Connection of unlimited relay boards with individual channel management\n📊 Viewing statistics and power consumption metrics for each device\n📱 Available as a Telegram Mini App or a full web portal",
+        "description_ru": "🔌 Управление реле-модулями: включение, выключение и контроль потребления тока, а также сценарий по триггерам\n🌐 Собственный API для прямого взаимодействия с реле-платами\n👤 Вход и регистрация через Telegram или e-mail\n📡 Мониторинг показаний реле в реальном времени\n📦 Подключение неограниченного количества плат и управление каждым каналом отдельно\n📊 Просмотр статистики и параметров потребления по каждому устройству\n📱 Доступно как Telegram Mini App или полноценный веб-портал",
+        "link": "https://youtu.be/5lsqW02NhpY",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/148/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/148/1.jpeg",
+            "/api/static/projects/148/2.jpeg",
+            "/api/static/projects/148/3.jpeg"
+        ]
+    },
+    {
+        "category": "Admin panels",
+        "category_ru": "Админ-панели",
+        "project_name": "Admin panel for managing custom relay boards",
+        "project_name_ru": "Админ-панель для управления кастомными платами реле",
+        "description": "🔌 Control of relay modules: turning channels on/off, monitoring power consumption, and running trigger-based scenarios\n🌐 Dedicated API for direct interaction with relay boards\n👤 Login and registration via Telegram or email\n📡 Real-time monitoring of relay readings\n📦 Connection of unlimited relay boards with individual channel management\n📊 Viewing statistics and power consumption metrics for each device\n📱 Available as a Telegram Mini App or a full web portal",
+        "description_ru": "🔌 Управление реле-модулями: включение, выключение и контроль потребления тока, а также сценарий по триггерам\n🌐 Собственный API для прямого взаимодействия с реле-платами\n👤 Вход и регистрация через Telegram или e-mail\n📡 Мониторинг показаний реле в реальном времени\n📦 Подключение неограниченного количества плат и управление каждым каналом отдельно\n📊 Просмотр статистики и параметров потребления по каждому устройству\n📱 Доступно как Telegram Mini App или полноценный веб-портал",
+        "link": "https://youtu.be/K3b4EOber54",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/147/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/147/2.jpeg",
+            "/api/static/projects/147/1.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Custom API for Generating Payment QR Codes for Multitransfer.ru",
+        "project_name_ru": "Кастомное API для генерации платёжных QR-кодов для Multitransfer.ru",
+        "description": "🌍 Selecting the destination country for currency transfers\n🤖 Automatic captcha solving in the background while the user fills in the details\n📄 Collecting recipient data to form the transfer\n🔗 Generating a transfer code\n⚙️ Fully autonomous integration operating independently of the Multitransfer.ru interface",
+        "description_ru": "🌍 Выбор страны для перевода в нужную валюту\n🤖 Автоматическое решение капчи в фоне, пока пользователь заполняет данные\n📄 Сбор данных о получателе для формирования перевода\n🔗 Генерация кода для перевода\n⚙️ Полностью автономная интеграция, работающая независимо от Multitransfer.ru",
+        "link": "https://youtu.be/MKaVRPVNqkk",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/146/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/146/1.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Mini app A-Change - Exchange Aggregator",
+        "project_name_ru": "Mini app A-Change - агрегатор обменников",
+        "description": "For Users\n🌍 Search for exchangers by countries and cities.\n🔍 Filter by coin, network, amount, and receipt method.\n📈 Actual rate and exchanger rating.\n\nFor Exchanger Owners\n⚙️ Connect and configure your exchanger.\n💰 Manage rates, exchange methods, and modifiers.\n📍 Add countries and cities for coverage.\n🔔 Set up a notification channel.\n⭐ Manage ratings and reviews.",
+        "description_ru": "Для пользователей\n🌍Поиск обменников по странам и городам\n🔍Фильтр по монете, сети, сумме и методу получения\n📈 Актуальный курс и рейтинг обменников\n\nДля владельцев обменников \n⚙️Подключение и настройка своего обменника\n💰Управление курсами, методами обмена и модификаторами\n📍Добавление стран и городов покрытия\n🔔Настройка канала уведомлений\n⭐Управление рейтингами и отзывами",
+        "link": "https://youtu.be/fd8pMTKl8Ds",
+        "price": "8 000 $",
+        "general_photo": "/api/static/projects/145/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/145/2.jpeg",
+            "/api/static/projects/145/4.jpeg",
+            "/api/static/projects/145/1.jpeg",
+            "/api/static/projects/145/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram mini app “Cashback Bot”",
+        "project_name_ru": "Telegram mini app \"Cashback Bot\"",
+        "description": "🛒 Current cashback offers for groceries, cosmetics, alcohol, and other categories\n🧾 Receipt scanning via camera to receive cashback\n💰 Cashback balance in USDT\n💸 Withdrawal of funds in USDT with network selection (BEP20, ERC20, TRC20)\n⏱️ Full history of all operations\n🛠️ Built-in support service",
+        "description_ru": "🛒 Актуальные предложения по кэшбэку для продуктов, косметики, алкоголя и других категорий\n🧾 Сканирование чеков через камеру для получения кэшбэка\n💰 Баланс кэшбэка в USDT \n💸 Вывод средств в USDT с выбором сети (BEP20, ERC20, TRC20)\n⏱️ История всех операций\n🛠️ Встроенная служба поддержки",
+        "link": "https://youtu.be/cmPxL_1WFlA",
+        "price": "3 000 $",
+        "general_photo": "/api/static/projects/144/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/144/1.jpeg",
+            "/api/static/projects/144/2.jpeg",
+            "/api/static/projects/144/3.jpeg",
+            "/api/static/projects/144/4.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram bot with a mini app — Analytics system for Wildberries sellers",
+        "project_name_ru": "Telegram-бот с mini app — Система аналитики для продавцов Wildberries",
+        "description": "📊 Interactive dashboard with key metrics: sales, revenue, cost price, and net profit\n🧾 Cost management and operational expense tracking by SKU and period\n📈 Charts and reports showing profit trends, top products, and monthly orders\n🎯 Tracking of advertising performance and campaign effectiveness\n🔎 Monitoring of positions and KPIs: rankings, conversions, traffic, competitors, and ads\n⚙️ Group creation, tax settings, and data export for accounting and analytics",
+        "description_ru": "📊 Интерактивная панель с ключевыми метриками продаж, выручки, себестоимости и чистой прибыли\n🧾 Управление себестоимостью и операционными расходами по артикулам и периодам\n📈 Графики и отчёты: динамика прибыли, топ-товары и заказы по месяцам\n🎯 Отслеживание показателей и эффективности рекламных кампаний\n🔎 Мониторинг позиций и KPI: позиции, конверсии, трафик, конкуренты и реклама\n⚙️ Создание групп, настройка налогов и экспорт данных для учёта и аналитики",
+        "link": "https://youtu.be/wOvWnqaYLus",
+        "price": "2 500 $",
+        "general_photo": "/api/static/projects/143/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/143/2.jpeg",
+            "/api/static/projects/143/1.jpeg",
+            "/api/static/projects/143/3.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for MPpulse",
+        "project_name_ru": "Лендинг MPpulse",
+        "description": "🤖 Showcases the MPpulse service for Wildberries sellers.\n💸 Offers three pricing plans and a free trial period.\n🔗 Leads to the login/registration page to start working.\n📱 Optimized for mobile devices.",
+        "description_ru": "🤖 Презентует сервис MPpulse для селлеров Wildberries. \n💸 Предоставляет 3 тарифа и бесплатный тестовый период.\n🔗 Ведет на страницу входа/регистрации для начала работы. \n📱 Адаптирован под мобильные устройства.",
+        "link": "https://youtu.be/RN70CE9GZhs",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/142/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/142/1.jpeg"
+        ]
+    },
+    {
+        "category": "Admin panels",
+        "category_ru": "Админ-панели",
+        "project_name": "Admin panel of the QR Pay payment system",
+        "project_name_ru": "Админ-панель платежной системы QR Pay",
+        "description": "📊 Interactive dashboard with charts for incoming/outgoing transactions and key financial metrics\n👥 User and trader management with ratings, blocking features, and wallet details\n💼 Wallet and master-wallet management with balances across networks (USDT TRC20/ERC20/BEP20)\n💳 Full transaction log with filters by date, operation type, and direction (payment, withdrawal, refund)\n📱 Device management and priority settings for processing payments\n🔎 Detailed operation and user profiles with history, statuses, and AML investigation tools\n⚙️ Withdrawal request processing, expense control, and income/expense reporting",
+        "description_ru": "📊 Интерактивная панель с графиками входящих и исходящих операций и ключевыми финансовыми метриками\n👥 Управление пользователями и трейдерами с рейтингами, блокировками и деталями по кошелькам\n💼 Управление кошельками и мастер-кошельком с отображением балансов по сетям (USDT TRC20/ERС20/BEP20)\n💳 Полный журнал транзакций с фильтрами по дате, типу операции и направлению (платёж, вывод, возврат)\n📱 Управление устройствами и приоритетами для проведения платежей\n🔎 Детальные карточки операций и пользователей с историей, статусами и возможностью расследования AML\n⚙️ Обработка заявок на вывод, контроль расходов и отчёты по приёмам/расходам",
+        "link": "https://youtu.be/iYVQjFC0tKo",
+        "price": "15 000 $",
+        "general_photo": "/api/static/projects/141/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/141/1.jpeg",
+            "/api/static/projects/141/2.jpeg"
+        ]
+    },
+    {
+        "category": "Admin panels",
+        "category_ru": "Админ-панели",
+        "project_name": "Trading Management System for the QR Pay project",
+        "project_name_ru": "Система управления трейдингом для проекта QR Pay",
+        "description": "💳 Allows traders to pay client orders via QR code\n🏦 Features a P2C (Pay-to-Client) interface for processing incoming orders\n💰 Displays the trader’s current balance in USDT\n🚦 Enables going online or offline with additional filters for order management\n⏰ Provides detailed information about the active order, including a countdown timer and QR code for payment\n📜 Shows a complete transaction history with statuses and details of each operation\n📱 Available in mobile, tablet, and desktop versions",
+        "description_ru": "💳 Позволяет осуществлять трейдерам оплату заказов клиента по QR-коду\n🏦 Представляет собой интерфейс P2C (Pay-to-Client) для обработки входящих заказов \n💰 Показывает текущий баланс трейдера в USDT \n🚦 Возможность выйти на линию и уйти с линии заявок с дополнительными фильтрами по заявкам\n⏰ Предоставляет детальную информацию об активном ордере с таймером обратного отсчета и QR-код для осуществления платежа\n📜 Отображает подробную историю операций трейдера, включая статусы и детали транзакций\n📱 Доступна в мобильной, планшетной и десктопной версиях",
+        "link": "https://youtu.be/pEUhfdEGUfY",
+        "price": "6 000 $",
+        "general_photo": "/api/static/projects/140/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/140/1.jpeg",
+            "/api/static/projects/140/2.jpeg"
+        ]
+    },
+    {
+        "category": "Admin panels",
+        "category_ru": "Админ-панели",
+        "project_name": "Analytics system for Wildberries sellers",
+        "project_name_ru": "Система аналитики для продавцов Wildberries",
+        "description": "📊 Interactive dashboard with key metrics: sales, revenue, cost price, and net profit\n🧾 Cost management and operational expense tracking by SKU and period\n📈 Charts and reports showing profit trends, top products, and monthly orders\n🎯 Tracking of advertising performance and campaign effectiveness\n🔎 Monitoring of positions and KPIs: rankings, conversions, traffic, competitors, and ads\n⚙️ Group creation, tax settings, and data export for accounting and analytics\n📱 Adapted for mobile devices\n📲 Telegram Mini App and mobile application for quick access to analytics",
+        "description_ru": "📊 Интерактивная панель с ключевыми метриками продаж, выручки, себестоимости и чистой прибыли\n🧾 Управление себестоимостью и операционными расходами по артикулам и периодам\n📈 Графики и отчёты: динамика прибыли, топ-товары и заказы по месяцам\n🎯 Отслеживание показателей и эффективности рекламных кампаний\n🔎 Мониторинг позиций и KPI: позиции, конверсии, трафик, конкуренты и реклама\n⚙️ Создание групп, настройка налогов и экспорт данных для учёта и аналитики\n📱 Адаптирован под мобильные устройства \n📲  Telegram Mini App и мобильное приложение для быстрого доступа к аналитике",
+        "link": "https://youtu.be/unVAmgVKLBA",
+        "price": "10 000 $",
+        "general_photo": "/api/static/projects/139/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/139/4.jpeg",
+            "/api/static/projects/139/5.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for GameSport BET",
+        "project_name_ru": "Лендинг GameSport BET",
+        "description": "🎮 Showcases the GameSport BET betting and analytics platform\n📊 Demonstrates the Telegram Mini App features and app interface\n🏆 Highlights rankings, predictions, and analyst statistics\n💸 Explains in-app currency, betting options, and earning opportunities\n📱 Optimized for mobile devices",
+        "description_ru": "🎮 Презентует платформу ставок и аналитики GameSport BET\n📊 Показывает функционал Telegram Mini App и интерфейс приложения\n🏆 Демонстрирует рейтинги, прогнозы и статистику аналитиков\n💸 Рассказывает о валюте, ставках и возможностях заработка\n📱 Адаптирован под мобильные устройства",
+        "link": "https://youtu.be/Wz8xgT7sqSM",
+        "price": "2 000 $",
+        "general_photo": "/api/static/projects/138/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/138/1.jpeg",
+            "/api/static/projects/138/2.jpeg",
+            "/api/static/projects/138/3.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Now Call — video calls right in your browser",
+        "project_name_ru": "Now Call — видеозвонки прямо в браузере",
+        "description": "🌍 Communicate from anywhere in the world\n📞 Free calls and video meetings in the browser without installing an app\n🌐 Works in all modern browsers\n🔐 Confidential and secure meetings without registration\n🖥️ Screen sharing\n📷 High-quality webcam streaming\n💬 Group or private chat with conversation history\n⏺️ Meeting recording for later use\n🧩 Interactive whiteboard for collaboration\n📂 File sharing between participants directly in the room\n🤖 Built-in ChatGPT for tips and assistance\n♾️ Unlimited conference rooms with no time limits\n📱 Accessible from any device\n🛠️ Technical support via Telegram chat",
+        "description_ru": "🌍 Общение из любой точки мира\n📞 Бесплатные звонки и видеовстречи в браузере без установки приложения\n🌐 Работает во всех современных браузерах\n🔐 Конфиденциальные и безопасные встречи без регистрации\n🖥️ Совместный доступ к экрану\n📷 Трансляция с веб-камеры в высоком качестве\n💬 Общий или личный чат с сохранением переписки \n⏺️ Запись встреч для дальнейшего использования\n🧩 Интерактивная доска для совместной работы\n📂 Обмен файлами между участниками прямо в комнате\n🤖 Встроенный ChatGPT для подсказок и помощи\n♾️ Неограниченное количество конференц-комнат без лимитов по времени\n📱 Доступ с любого устройства\n🛠️ Техподдержка через чат Telegram",
+        "link": "https://youtu.be/0Md4XmOSJYI",
+        "price": "2 000 $",
+        "general_photo": "/api/static/projects/137/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/137/2.jpeg",
+            "/api/static/projects/137/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "TerraPay payment system personal account in Telegram mini app",
+        "project_name_ru": "Личный кабинет платёжной системы TerraPay в Telegram mini app",
+        "description": "🏠 Display of all current balances in different currencies.\n📊 Transaction history with filters and export to a spreadsheet.\n🧾 Creation of invoices and orders with project, currency, and payment method selection.\n🔁 Recurring payments with period setup and subscription list.\n💸 Withdrawals with detailed balances by currency and transaction history.\n👤 Interface language switching.",
+        "description_ru": "🏠 Отображение всех текущих балансов по разным валютам.\n📊 История транзакций с фильтрами и выгрузкой в таблицу.\n🧾 Создание счетов и ордеров с выбором проекта, валюты и метода оплаты.\n🔁 Создание регулярных платежей с настройкой периода и списком подписок.\n💸 Вывод средств с показателями по по каждой валюте и историей операций.\n👤 Переключение языка интерфейса",
+        "link": "https://youtu.be/ucgWyi7JkdM",
+        "price": "3000 $",
+        "general_photo": "/api/static/projects/136/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/136/1.jpeg",
+            "/api/static/projects/136/2.jpeg",
+            "/api/static/projects/136/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram bot with the GameSport BET mini app — a bookmaker emulator",
+        "project_name_ru": "Telegram-бот с mini app GameSport BET — эмулятор букмекерской конторы",
+        "description": "🎯 Bets on esports matches\n📊 Analytics and recommendations from GameSport\n👤 Profile with monthly statistics and betting history\n🏆 Rankings and competitions with other users\n🎁 Missions and partner offers for coins\n💸 In-app currency and promotions\n🔎 Filters by games and tournaments\n🔗 Referral program with bonuses\n🛠️ User support service",
+        "description_ru": "🎯 Ставки на киберспортивные матчи \n📊 Аналитика и рекомендации от GameSport\n👤 Профиль со статистикой по месяцам и историей ставок\n🏆 Рейтинг и соревнования с другими пользователями\n🎁 Задачи и партнёрские офферы за коины\n💸 Внутренняя валюта и промо-акции\n🔎 Фильтры по играм и турнирам\n🔗 Реферальная программа с бонусами\n🛠️ Техподдержка пользователей",
+        "link": "https://youtu.be/apps0fWtjHA",
+        "price": "5000 $",
+        "general_photo": "/api/static/projects/135/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/135/1.jpeg",
+            "/api/static/projects/135/2.jpeg",
+            "/api/static/projects/135/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram-bot Now Call for Video Calls",
+        "project_name_ru": "Telegram-bot Now call для видеозвонков",
+        "description": "🌍 Communicate from anywhere in the world\n🤖 The bot shows available commands when mentioning @nowcall_bot\n📞 Create call links using the command @nowcall_bot call in any chat\n🔐 Confidential and secure calls with no registration required\n📣 Built-in ad section in call invitations\n🛠️ User support available via chat",
+        "description_ru": "🌍 Общение из любой точки мира\n🤖 Бот показывает доступные команды при упоминании @nowcall_bot\n📞 Создание ссылок на звонки командой @nowcall_bot call в любом чате\n🔐 Конфиденциальные и безопасные звонки без регистрации\n📣 Встроенный рекламный блок в приглашениях на звонок\n🛠️ Техподдержка пользователей через чат",
+        "link": "https://youtu.be/A28HheI2cD8",
+        "price": "2000 $",
+        "general_photo": "/api/static/projects/134/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/134/1.jpeg",
+            "/api/static/projects/134/2.jpeg",
+            "/api/static/projects/134/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram-bot QR Pay with mini app",
+        "project_name_ru": "Telegram-бот с mini app QR Pay",
+        "description": "💸 Pay bills via QR code in Indonesia, Thailand, Malaysia, and Singapore\n📷 Built-in QR code scanner and generator\n💱 Top-up and withdraw USDT (TRC20 / ERC20 / BEP20)\n🔁 Internal transfers by UID with zero fees\n🏦 On-chain withdrawals to external addresses with network selection\n📊 Transaction history with filters\n📈 Activity chart\n👤 Referral program and partnership opportunities\n🌍 Multilingual interface\n🗡️ Trader mode\n🕐 Instant payments\n🛠️ Built-in support service",
+        "description_ru": "💸 Оплата счетов через QR-код в Индонезии, Таиланде, Малайзии и Сингапуре\n💱 Пополнение и вывод USDT (TRC20/ERC20/BEP20)\n🔁 Внутренние переводы по UID с нулевой комиссией\n🏦 Ончейн-вывод на внешний адрес с выбором сети\n📊 История операций с фильтрами \n📈 График активности \n💹 Виджет курсов валют (IDR, THB, SGD, MYR)\n📷 Встроенные сканер и генератор QR\n👤 Реферальная программа + партнёрство\n🌍 Переключение языка интерфейса\n🗡️ Режим трейдера \n🕐 Мгновенные платежи \n🛠️ Встроенная служба поддержки",
+        "link": "https://youtu.be/1VEP7gPbWjc",
+        "price": "25 000 $",
+        "general_photo": "/api/static/projects/133/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/133/1.jpeg",
+            "/api/static/projects/133/2.jpeg",
+            "/api/static/projects/133/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram-bot GameSport with mini app",
+        "project_name_ru": "Telegram-bot GameSport с mini app",
+        "description": "📊 The mini app provides forecasts and analytics for sports events.\n💸 A subscription gives access to match recommendations, contests, and the spin wheel.💵 Tickets are credited and replenished daily with a subscription.\n🎟 The subscription type (Lite or Pro) determines the level of access to forecasts and analytics.\n🔗 Users can follow links to bookmaker platforms to place bets based on predictions.\n🏆 Contests allow multiple entries — each entry increases the chance of winning.\n🎡 Tickets can be used to spin the wheel and win additional tickets.\n🎯 Completing tasks earns tickets, spins, and contest entries.\n📬 FAQ section and support chat available via Jivo.",
+        "description_ru": "📊 В mini app доступны прогнозы и аналитика спортивных событий.\n💸 Подписка открывает доступ к рекомендациям по матчам, а также к конкурсам и колесу.\n💵 По подписке начисляются и ежедневно пополняются билеты.\n🎟 Тип подписки (Lite или Pro) определяет уровень доступа к прогнозам и аналитике.\n🔗 Возможность перехода на платформы букмекеров для ставок по прогнозам.\n🏆 Конкурсы позволяют записываться на участие многократно, каждая запись повышает шанс на приз.\n🎡 За билеты можно запускать колесо и получать дополнительные билеты.\n🎯 Выполнение заданий приносит билеты, прокруты колеса и участие в конкурсах.\n📬 Раздел FAQ и чат поддержки через Jivo.",
+        "link": "https://youtu.be/PgzIU-6qSE8",
+        "price": "7 000 $",
+        "general_photo": "/api/static/projects/132/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/132/0.jpeg",
+            "/api/static/projects/132/1.jpeg",
+            "/api/static/projects/132/2.jpeg",
+            "/api/static/projects/132/3.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "GameSport App",
+        "project_name_ru": "Приложение GameSport",
+        "description": "📊 The app provides forecasts and analytics for sports events.\n🔐 Registration available via Telegram, VK, email with one-time password (OTP), and through GameSport.\n💸 A subscription gives access to match recommendations, contests, and the spin wheel.\n💵 Tickets are credited and replenished daily with a subscription.\n🎟 The subscription type (Lite or Pro) determines the level of access to forecasts and analytics.\n🔗 Users can follow links to bookmaker platforms to place bets based on predictions.\n🏆 Contests allow multiple entries — each entry increases the chance of winning.\n🎡 Tickets can be used to spin the wheel and win additional tickets.\n🎯 Completing tasks earns tickets, spins, and contest entries.\n📬 FAQ section and support chat available via Jivo.",
+        "description_ru": "📊 В приложении доступны прогнозы и аналитика спортивных событий.\n🔐 Регистрация через Telegram, VK, email с одноразовым кодом (OTP) и через GameSport.\n💸 Подписка открывает доступ к рекомендациям по матчам, а также к конкурсам и колесу.\n💵 По подписке начисляются и ежедневно пополняются билеты.\n🎟 Тип подписки (Lite или Pro) определяет уровень доступа к прогнозам и аналитике.\n🔗 Возможность перехода на платформы букмекеров для ставок по прогнозам.\n🏆 Конкурсы позволяют записываться на участие многократно, каждая запись повышает шанс на приз.\n🎡 За билеты можно запускать колесо и получать дополнительные билеты.\n🎯 Выполнение заданий приносит билеты, прокруты колеса и участие в конкурсах.\n📬 Раздел FAQ и чат поддержки через Jivo.",
+        "link": "https://youtu.be/B0lXapaKwvY",
+        "price": "7 000 $",
+        "general_photo": "/api/static/projects/131/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/131/1.jpeg",
+            "/api/static/projects/131/2.jpeg",
+            "/api/static/projects/131/3.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Motor Oil Selection API System",
+        "project_name_ru": "API-система подбора моторных масел",
+        "description": "🔍 Search for motor oils using specific filters via a single API\n🤖 Telegram bot with a user-friendly interface for motor oil search based on the API\n🛠️ Admin panel for product management: adding items, descriptions, and images\n🌐 Iframe for integrating the motor oil search system into any web portal",
+        "description_ru": "🔍 Поиск моторных масел по заданным фильтрам через единый API\n🤖 Telegram-бот с удобным интерфейсом для поиска моторных масел на базе API\n🛠️ Админ-панель для управления ассортиментом: добавление продуктов, описание, фотографии\n🌐 Iframe для интеграции системы поиска моторных масел на любой веб-портал",
+        "link": "https://youtu.be/aRJx1odTLDI",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/130/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/130/1.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram bot KupiAuto with mini app",
+        "project_name_ru": "Telegram-bot с mini app KupiAuto",
+        "description": "🚗 Purchase of cars from the USA\n📸 Detailed car profiles with photos, VIN number, year of manufacture, mileage, and full specifications\n💰 Actual dealer prices available for purchase with delivery\n🎯 Convenient filters by make and model, year, mileage, drivetrain type, exterior and interior color, and price\n⭐ Configuration ratings\n💬 Quick contact with a manager in one click\n🔔 Filter-based notification system — the bot alerts you when a suitable car is found",
+        "description_ru": "🚗 Покупка авто из США\n📸 Подробные карточки авто с фото, VIN-номером, годом выпуска, пробегом и всеми характеристиками автомобиля\n💰 Актуальные цены от дилеров для покупки с доставкой\n🎯 Удобный фильтр по марке и модели, году выпуска, пробегу, типу привода, цвету кузова и салона, цене\n⭐ Рейтинг конфигураций\n💬 Быстрая связь с менеджером в один клик\n🔔 Система уведомлений по фильтрам - бот уведомляет, когда найдётся подходящая машина",
+        "link": "https://youtu.be/kynUDqOJs70",
+        "price": "5 000 $",
+        "general_photo": "/api/static/projects/129/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/129/1.jpeg",
+            "/api/static/projects/129/2.jpeg",
+            "/api/static/projects/129/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram-bot Rocket with mini app",
+        "project_name_ru": "Telegram-bot с mini app Rocket",
+        "description": "💱 Exchange RUB, USD, EUR, and USDT to Indonesian Rupiah (IDR)\n🏦 Receive funds via GoPay, Indomaret, ATMs, or courier\n📲 GoPay transfer within 5 minutes\n🏧 Withdraw cash from ATMs without a card\n🛒 Pick up cash at Indomaret stores\n🚚 Cash delivery by courier to your address\n📈 Real-time exchange rates\n📋 Full transaction history\n🔢 Limits depend on the chosen payout method\n🧾 Custom solutions for exchanges above standard limits\n💬 Built-in reviews section\n🧠 Integrated FAQ section\n🛠️ Support available via in-app system",
+        "description_ru": "💱 Обмен RUB, USD, EUR и USDT на индонезийские рупии (IDR)\n🏦 Получение средств через GoPay, Indomaret, банкоматы или курьера\n📲 Перевод на GoPay за 5 минут\n🏧 Снятие наличных в банкомате без карты\n🛒 Получение наличных в Indomaret \n🚚 Доставка наличных курьером по адресу\n📈 Актуальные курсы валют в реальном времени\n📋 История всех операций\n🔢 Лимиты зависят от способа получения\n🧾 Индивидуальные условия для обмена выше лимитов\n💬 Раздел с отзывами\n🧠 Встроенный раздел FAQ\n🛠️ Техподдержка через встроенную систему",
+        "link": "https://youtu.be/Q-7GIpdzzxk",
+        "price": "7 000 $",
+        "general_photo": "/api/static/projects/128/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/128/1.jpeg",
+            "/api/static/projects/128/2.jpeg",
+            "/api/static/projects/128/3.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram bot Click Pay with mini app",
+        "project_name_ru": "Telgram-bot с mini app Click Pay",
+        "description": "💸 Pays bills in Russia via SBP QR code\n💱 Accepts USDT (TRC20/ERC20/BEP20) at a favorable rate\n📊 Transaction history\n📷 Built-in QR code scanner\n👤 Referral program\n🔐 Anonymous payments with no verification\n🌍 Interface language switch\n🕐 1-minute payments available 24/7\n🛠️ Built-in support service",
+        "description_ru": "💸 Оплачивает счета в РФ по QR-коду СБП \n💱 Принимает USDT (TRC20/ERC20/BEP20) по выгодному курсу\n📊 История операций \n📷 Встроенный сканер QR-кодов\n👤 Реферальная программа\n🔐 Анонимные платежи без верификации\n🌍 Смена языка интерфейса\n🕐 Оплата за 1 минуту 24/7 \n🛠️ Встроенная техподдержка",
+        "link": "https://youtu.be/8bHV2NzrJgg",
+        "price": "7 000 $",
+        "general_photo": "/api/static/projects/127/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/127/1.jpeg",
+            "/api/static/projects/127/2.jpeg",
+            "/api/static/projects/127/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram-bot Native VPN",
+        "project_name_ru": "Telegram-бот Native VPN",
+        "description": "🌐 The bot helps bypass restrictions and maintain online privacy.\n🔐 Fast and secure internet connection via the VLESS Reality protocol.\n📲 Convenient system with one-click download and connection.\n⚙️ VPN setup takes just a couple of minutes and is available on all devices: Android, iOS, Windows, macOS.\n🇷🇺 Instructions on how to access .ru websites without disconnecting the VPN.\n🛠 Manual setup using VLESS keys for any device, including smart TVs.\n⏰ Subscription expiration notifications.\n📢 User broadcast messages.\n💳 Integrated payment system.\n🌐 Single link to connect to multiple VPN servers.\n➕ Ability to add new VPN servers via the admin panel.\n⚖️ Automatic load balancing across servers.\n🛡 Admin panel for bot management.\n🎁 Trial period for new users.\n🏷 Promo code support.",
+        "description_ru": "🌐 Бот помогает обойти блокировки и сохранить конфиденциальность онлайн.\n🔐 Быстрое и безопасное подключение к интернету через протокол VLESS Reality.\n📲 Удобная система с возможностью скачать и подключиться по нажатию на кнопку.\n⚙️ Настройка VPN занимает пару минут и доступна на всех устройствах: Android, iOS, Windows, macOS.\n🇷🇺 Инструкции по доступу к .ru-сайтам без отключения VPN.\n🛠 Ручная настройка через VLESS-ключи для любого устройства, в том числе смарт-ТВ.\n⏰ Оповещение об окончании подписки.\n📢 Рассылка пользователям.\n💳 Подключена платёжная система.\n🌐 Одна ссылка для подключения нескольких VPN-серверов.\n➕ Возможность добавления новые VPN-сервера через панель управления.\n⚖️ Автоматическое распределение нагрузки по серверам.\n🛡 Админ-панель для управления ботом.\n🎁 Триал-период для новых пользователей.\n🏷 Поддержка промокодов.",
+        "link": "https://youtu.be/WtBzHSlfPZc",
+        "price": "1000 $",
+        "general_photo": "/api/static/projects/126/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/126/1.jpeg",
+            "/api/static/projects/126/2.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for the TerraPay payment system",
+        "project_name_ru": "Лендинг для платежной системы TerraPay",
+        "description": "👋 Introduces the features of the TerraPay payment system\n📋 Registration form to start accepting payments\n🌍 Multilingual interface\n📱 Mobile-friendly design",
+        "description_ru": "👋 Знакомит с возможностями платёжной системы TerraPay\n📋 Регистрация для начала приёма платежей\n🌍 Мультиязычный интерфейс \n📱 Адаптированная мобильная версия",
+        "link": "https://youtu.be/FdFxT8LUAUk?si=YvQ7C_FZhQVDtN0n",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/125/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/125/1.jpeg",
+            "/api/static/projects/125/2.jpeg",
+            "/api/static/projects/125/3.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "Cometa App",
+        "project_name_ru": "Приложение Cometa",
+        "description": "📷 Pay for purchases with cryptocurrency USDT (TRC-20) via QR codes (SBP)\n🔐 Authorization via Telegram\n🔓 Login using biometrics: fingerprint and Face ID\n📊 View transaction history with details by date, amount, and status\n💰 Top up USDT (TRC-20) balance\n🛡️ AML transaction checks\n💱 Display balance in RUB at the current exchange rate\n👥 Referral program\n🌐 Interface language switching",
+        "description_ru": "📷 Оплата покупок криптовалютой USDT (TRC-20) по QR-кодам (СБП)\n🔐 Авторизация через Telegram\n🔓 Вход с помощью биометрии: отпечаток пальца и Face ID\n📊 Просмотр истории операций с детализацией по дате, сумме и статусу\n💰 Пополнение баланса USDT (TRC-20) \n🛡️ AML-проверка транзакций\n💱 Отображение баланса в рублях по актуальному курсу\n👥 Реферальная программа\n🌐 Смена языка интерфейса",
+        "link": "https://youtu.be/fikY4ovOV7Y",
+        "price": "5 000 $",
+        "general_photo": "/api/static/projects/124/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/124/1.jpeg",
+            "/api/static/projects/124/2.jpeg",
+            "/api/static/projects/124/3.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing page for Transferium",
+        "project_name_ru": "Лендинг для компании Transferium",
+        "description": "👋 Introduces clients to the services offered by Transferium  \n📋 Provides a registration form to start using the Transferium platform  \n🌍 Multilingual interface  \n📱 Mobile-friendly design",
+        "description_ru": "👋 Знакомит клиентов c услугами компании Transferium\n📋 Предоставляет форму регистрации для начала работы с платформой Transferium\n🌍 Мультиязычный интерфейс \n📱 Адаптированная мобильная версия",
+        "link": "https://youtu.be/Gk4To-_viMw",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/123/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/123/1.jpeg",
+            "/api/static/projects/123/2.jpeg",
+            "/api/static/projects/123/3.jpeg",
+            "/api/static/projects/123/4.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "PulsarAI Landing Page",
+        "project_name_ru": "Лендинг PulsarAI",
+        "description": "👋 Introduces customers to the Sugar Pulse project\n💸 Offers a subscription to the Sugar Pulse service for 1 month, 3 months, or 1 year\n🔓 After purchasing a subscription, users gain access to the service’s features\n🌍 Multilingual interface\n📱 Mobile-friendly version",
+        "description_ru": "👋 Знакомит клиентов с проектом Sugar Pulse\n💸 Предоставляет подписку на сервис Sugar Pulse на 1, 3 месяца или 1 год\n🔓 После покупки подписки пользователю открывается доступ к функциям сервиса\n🌍 Мультиязычный интерфейс \n📱 Адаптированная мобильная версия",
+        "link": "https://youtu.be/O9GGu4lLqdQ?si=rsWKIbyia7A7oxuP",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/122/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/122/2.jpeg",
+            "/api/static/projects/122/3.jpeg",
+            "/api/static/projects/122/4.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "Sprite Payment System Personal Account",
+        "project_name_ru": "Приложение Sprite",
+        "description": "🔐 Authorization via Telegram, email, or phone number with one-time password (OTP).\n📈 Detailed reports on incoming and outgoing transactions with data export to a spreadsheet.\n💳 Creation of invoices and orders with currency selection.\n💸 Withdrawal of funds from balance and display of balances by currency.\n🔌 API for external integration.",
+        "description_ru": "🔐 Авторизация через Telegram, email или номер телефона с одноразовым паролем (OTP).\n📈 Подробные отчёты по входящим и исходящим операциям с экспортом данных в таблицу.\n💳 Создание счетов и ордеров с выбором валюты.\n💸 Снятие средств с баланса и отображение балансов по валютам.\n🔌 API для внешней интеграции",
+        "link": "https://youtu.be/01x9_YAz-ws?si=jEl5_PKBe5drYM-8",
+        "price": "3 000 $",
+        "general_photo": "/api/static/projects/113/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/113/1.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "App MY ARCANE",
+        "project_name_ru": "Приложение MY ARCANE",
+        "description": " 🔮 Performs Tarot card readings, numerology analysis, palmistry, horoscope creation using GPT, saves results in the mini app archive, and sends the interpretation to Telegram.\n🛒 A payment system is integrated for purchasing crystals.\n🌐 Multilingual interface for the convenience of users from around the world.",
+        "description_ru": "🔮 Выполняет расклад карт Таро, нумерологический анализ, гадание по руке, составление гороскопа с помощью GPT, сохраняет результаты в архиве mini app и отправляет расшифровку в Telegram.\n🛒 Подключена платежная система для покупки кристаллов.\n🌐 Мультиязычный интерфейс для удобства пользователей со всего мира.",
+        "link": "https://youtu.be/ifzfgJo7XLo?si=TwgLveQIICOC13Qd",
+        "price": "1 200 $",
+        "general_photo": "/api/static/projects/110/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/110/2.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Website MY ARCANE",
+        "project_name_ru": "Сайт MY ARCANE",
+        "description": " 🔮 Performs Tarot card readings, numerology analysis, palmistry, horoscope creation using GPT, saves results in the mini app archive, and sends the interpretation to Telegram.\n🛒 A payment system is integrated for purchasing crystals.\n🌐 Multilingual interface for the convenience of users from around the world.",
+        "description_ru": "🔮 Выполняет расклад карт Таро, нумерологический анализ, гадание по руке, составление гороскопа с помощью GPT, сохраняет результаты в архиве mini app и отправляет расшифровку в Telegram.\n🛒 Подключена платежная система для покупки кристаллов.\n🌐 Мультиязычный интерфейс для удобства пользователей со всего мира.",
+        "link": "https://youtu.be/I6FzrqeRuZE?si=_EgzplrdBQdvZrzf",
+        "price": "800 $",
+        "general_photo": "/api/static/projects/109/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/109/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram bot MY ARCANE with mini app",
+        "project_name_ru": "Telegram-bot MY ARCANE с mini app",
+        "description": " 🔮 Performs Tarot card readings, numerology analysis, palmistry, horoscope creation using GPT, saves results in the mini app archive, and sends the interpretation to Telegram.\n🛒 A payment system is integrated for purchasing crystals.\n📱 The mini app sets the interface language chosen in Telegram.",
+        "description_ru": "🔮 Выполняет расклад карт Таро, нумерологический анализ, гадание по руке, составление гороскопа с помощью GPT, сохраняет результаты в архиве mini app и отправляет расшифровку в Telegram.\n🛒 Подключена платежная система для покупки кристаллов.\n📱 Mini app устанавливает язык интерфейса выбранный в Telegram.",
+        "link": "https://youtu.be/TgZshXsaHFw?si=GK0dpezQHvAJtqP3",
+        "price": "900 $",
+        "general_photo": "/api/static/projects/108/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/108/2.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for the company UGS",
+        "project_name_ru": "Сайт для компании Unit Global System",
+        "description": " 📱 Responsive mobile version",
+        "description_ru": "📱 Адаптивная мобильная версия",
+        "link": "https://youtu.be/-O-2j2-vphs?si=ZAJP6ui9mPIwdTFe",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/107/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "WhatsApp-bot VoltExpert",
+        "project_name_ru": "WhatsApp-bot VoltExpert",
+        "description": " 🔧 Provides repair request submissions through a private Telegram channel.\n💬 Includes a section with user reviews from popular platforms.\n📂 Features a portfolio with work examples, organized by category.\n📲 The \"Contact\" button directs to messengers for consultation.",
+        "description_ru": "🔧 Обеспечивает подачу заявок на ремонт закрытый канал Telegram.\n💬 Содержит раздел с отзывами пользователей с популярных платформ.\n📂 Включает портфолио с примерами работ, сгруппированных по категориям.\n📲 Кнопка \"Контакты\" переводит в мессенджеры для получения консультации.",
+        "link": "https://youtu.be/JF51ZjtNob4?si=Nr4ktZl-3dHwbF_4",
+        "price": "700 $",
+        "general_photo": "/api/static/projects/106/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/106/2.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "EBox delivery service App",
+        "project_name_ru": "Приложение для службы доставки EBox",
+        "description": " 🌍 The app provides a convenient service for sending parcels from the USA to CIS countries.\n📦 The ability to track parcels using a tracking number.\n💰 A cost calculator helps estimate the delivery price based on the parcel's weight and destination.\n🌐 Multilingual interface for the convenience of users worldwide.\n⭐ Integrated review system with Trustpilot, where users share their feedback about the service.\n⚙️ An API is developed for quick cost calculation and order placement.\n📝 A step-by-step order form: enter recipient details, sender information, description of items in the parcel, and weight indication.",
+        "description_ru": "🌍 Приложение представляет удобный сервис для отправки посылок из США в страны СНГ.\n📦 Возможность отслеживать посылки по трек-номеру.\n💰 Калькулятор стоимости помогает рассчитать цену доставки в зависимости от веса посылки и пункта назначения.\n🌐 Мультиязычный интерфейс для удобства пользователей со всего мира.\n⭐ Интегрирована система отзывов с Trustpilot, где пользователи делятся своим мнением о сервисе.\n⚙️ Разработано API для быстрого расчета стоимости и оформления заказов.\n📝 Пошаговая форма для оформления заказа: ввод данных получателя, данных отправителя, описание товаров в посылке и указание веса.",
+        "link": "https://youtu.be/M0t7EOSIT0Y?si=xx2VI84-fUSqAJ1d",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/105/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/105/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram-bot with a web app for the EBox",
+        "project_name_ru": "Telegram-bot c web app для службы доставки EBox",
+        "description": " 🌍 The Telegram-bot with a web app provides a convenient service for sending parcels from the USA to CIS countries.\n📦 Track parcels using the tracking number.\n💰 The cost calculator helps calculate the delivery price based on the parcel's weight and destination.\n🌐 Multilingual interface for the convenience of users worldwide.\n⭐ Integrated Trustpilot review system, where users share their opinions about the service.\n⚙️ An API has been developed for quick cost calculation and order processing.\n📝 Step-by-step order form: entering recipient and sender details, description of the items in the parcel, and weight specification.",
+        "description_ru": "🌍 Telegram-bot с web app представляет удобный сервис для отправки посылок из США в страны СНГ.\n📦 Возможность отслеживать посылки по трек-номеру.\n💰 Калькулятор стоимости помогает рассчитать цену доставки в зависимости от веса посылки и пункта назначения.\n🌐 Мультиязычный интерфейс для удобства пользователей со всего мира.\n⭐ Интегрирована система отзывов с Trustpilot, где пользователи делятся своим мнением о сервисе.\n⚙️ Разработано API для быстрого расчета стоимости и оформления заказов.\n📝 Пошаговая форма для оформления заказа: ввод данных получателя, данных отправителя, описание товаров в посылке и указание веса.",
+        "link": "https://youtu.be/jO4gsLdv_JA?si=d9HxOMliyEndvTBy",
+        "price": "800 $",
+        "general_photo": "/api/static/projects/104/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/104/2.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Website for the EBox delivery service",
+        "project_name_ru": "Сайт для службы доставки EBox",
+        "description": " 🌍 The website provides a convenient service for sending parcels from the USA to CIS countries.\n📦 Track parcels using the tracking number.\n💰 The cost calculator helps calculate the delivery price based on the parcel's weight and destination.\n🌐 Multilingual interface for the convenience of users worldwide.\n⭐ Integrated Trustpilot review system, where users share their opinions about the service.\n⚙️ An API has been developed for quick cost calculation and order processing.\n📝 Step-by-step order form: entering recipient and sender details, description of the items in the parcel, and weight specification.",
+        "description_ru": "🌍 Сайт представляет удобный сервис для отправки посылок из США в страны СНГ.\n📦 Возможность отслеживать посылки по трек-номеру.\n💰 Калькулятор стоимости помогает рассчитать цену доставки в зависимости от веса посылки и пункта назначения.\n🌐 Мультиязычный интерфейс для удобства пользователей со всего мира.\n⭐ Интегрирована система отзывов с Trustpilot, где пользователи делятся своим мнением о сервисе.\n⚙️ Разработано API для быстрого расчета стоимости и оформления заказов.\n📝 Пошаговая форма для оформления заказа: ввод данных получателя, данных отправителя, описание товаров в посылке и указание веса.",
+        "link": "https://youtu.be/-AjkduRvPWU?si=--MDzH_5QX3VcT7u",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/103/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/103/3.jpeg",
+            "/api/static/projects/103/4.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram-bot VoltExpert",
+        "project_name_ru": "Telegram-bot VoltExpert",
+        "description": " 🔧 Accepts repair requests in a private channel.\n💬 Allows users to leave reviews directly in the bot, which are linked to the corresponding works in the portfolio, and provides links to reviews from other platforms.\n📂 Includes a portfolio with examples of work, grouped by categories.\n📲 The \"Contacts\" button redirects to messengers for consultation.",
+        "description_ru": "🔧 Обеспечивает прием заявок на ремонт в закрытый канал.\n💬 Позволяет оставлять отзывы прямо в боте, которые привязываются к соответствующим работам в портфолио, а также предоставляет ссылки на отзывы с других платформ.\n📂 Включает портфолио с примерами работ, сгруппированных по категориям.\n📲 Кнопка \"Контакты\" переводит в мессенджеры для получения консультации.",
+        "link": "https://youtu.be/MZpGGfUJqaw?si=mhvKvFJiuEJuNRs8",
+        "price": "600 $",
+        "general_photo": "/api/static/projects/102/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/102/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram-bot FatKat",
+        "project_name_ru": "Telegram-bot FatKat",
+        "description": " 📲 The bot checks the subscription to the channel.\n🍽️ Determines the number of calories, proteins, fats, and carbohydrates based on food photos.\n📚 Allows saving the history of all meals for all days.\n⚖️ Identifies weight from a photo of the scale and creates a graph showing the weight change for each day.\n⏰ Notifies users when it’s time to weigh themselves.\n💳 Provides the option to purchase a subscription: for 1 month, 1 month Premium, or 1 year Premium.\n💎 The Premium subscription grants access to a chat with a personal consultant, as well as the ability to participate in a referral program and receive payments for invited users.",
+        "description_ru": "📲 Бот проверяет подписку на канал.\n🍽️ Определяет количество калорий, белков, жиров и углеводов по фотографии блюд.\n📚 Позволяет сохранять историю всех блюд за все дни.\n⚖️ Определяет вес по фотографии весов и строит график изменения веса за каждый день.\n⏰ Уведомляет пользователей, когда пора измерить вес.\n💳 Предоставляет возможность покупки подписки: на 1 месяц, на 1 месяц Premium и на 1 год Premium.\n💎 Premium подписка дает доступ к чату с персональным консультантом, а также позволяет участвовать в реферальной программе и получать выплаты за привлеченных пользователей.",
+        "link": "https://youtu.be/3jTAKt8qXNg?si=HKK2A7UUJ-N5_mHo",
+        "price": "3000 $",
+        "general_photo": "/api/static/projects/101/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/101/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Bot SJP Tap Game with Web App",
+        "project_name_ru": "Telegram-bot SJP Tap Game с web app",
+        "description": " 🎮 The app demonstrates how the Tap Game works: it tracks each tap and interacts with the server to store data.\n👤 During the game, user actions are tracked, allowing the game state to be accurately synchronized with the server.\n⚙️ Perfect for testing the game, studying its structure, and understanding how the interaction between the app and the server works.",
+        "description_ru": "🎮 Приложение показывает, как работает игра Tap Game: оно отслеживает каждое нажатие и взаимодействует с сервером для хранения данных.\n👤В процессе игры отслеживаются действия пользователя, что позволяет точно синхронизировать состояние игры с сервером.\n⚙️ Отлично подходит для тестирования игры и изучения её структуры, а также для понимания того, как работает взаимодействие между приложением и сервером.",
+        "link": "https://youtu.be/xuLhuQSdEII?si=ObBtkVbJ79KtEZeq",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/100/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/100/2.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Website for the delivery service 2.0",
+        "project_name_ru": "Обновленная версия сайта для службы доставки из США в СНГ",
+        "description": " 🌍 The website provides a convenient service for sending parcels from the USA to the CIS countries.\n📦 The ability to enter a tracking number, which redirects to the page for tracking delivery status.\n💰 The cost calculator calculates the shipping price based on the parcel weight and destination, after which the order can be placed.\n📩 Order information is sent to a private Telegram channel for further processing.\n🌐 Multilingual interface.\n⭐ Integrated Trustpilot review system for feedback on the service.\n⚙️ An API has been developed for calculating costs and processing orders.\n+\n✍️ Electronic signature integration allows signing all necessary documents during the order process.\n📝 A step-by-step order form has been added: recipient details, sender details, description of the goods in the parcel, weight, and electronic signature.\n🚫 A section with a list of prohibited items for shipping.",
+        "description_ru": "🌍 Сайт предоставляет удобный сервис для отправки посылок из США в страны СНГ.\n📦 Возможность ввода трек-номера с перенаправлением на страницу для отслеживания доставки.\n💰 Калькулятор стоимости рассчитывает цену доставки на основе веса посылки и пункта назначения, после чего можно оформить заказ.\n📩 Информация о заказе отправляется в закрытый Telegram-канал для дальнейшей обработки.\n🌐 Мультиязычный интерфейс.\n⭐ Подключена система отзывов о сервисе с Trustpilot.\n⚙️ Разработано API для расчета стоимости и оформления заказов.\n+\n✍️ Интегрирована электронная подпись документов, что позволяет подписывать все необходимые документы в процессе оформления заказа.\n📝 Добавлена форма для оформления заказа по шагам: данные получателя, данные отправителя, описание товаров в посылке, вес и электронная подпись.\n🚫 Раздел с перечнем товаров, запрещенных к перевозке.",
+        "link": "https://youtu.be/BCSTBRziaUc?si=_9K9ECMEjOBb5_L0",
+        "price": "1 000 $",
+        "general_photo": "/api/static/projects/99/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/99/1.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "TerraPay Payment System Personal Account",
+        "project_name_ru": "Личный кабинет платёжной системы TerraPay",
+        "description": " 🔐 Authorization via Telegram with a one-time password \n📊 View all issued invoices and their statuses, as well as balances in different currencies.\n📈 Detailed report on all incoming transactions with the ability to filter by various criteria and export data to a spreadsheet for further analysis.\n💳 Creation of invoices, orders, and subscriptions with currency and payment method selection, as well as the ability to track the history of each.\n💸 Withdrawal system with detailed display of all current balances in different currencies.\n👤 User profile with the option to change the interface language.",
+        "description_ru": "🔐 Авторизация через Telegram с одноразовым паролем (OTP)\n📊 Просмотр всех выставленных счетов и их статусов, а также балансов по различным валютам.\n📈 Подробный отчёт по всем входящим операциям с возможностью фильтрации по различным критериям и выгрузки данных в таблицу для дальнейшего анализа.\n💳 Создание счетов, ордеров и подписок с выбором валюты и метода оплаты, а также возможность отслеживания истории по каждому из них.\n💸 Система снятия средств с баланса и подробное отображение всех текущих балансов по разным валютам.\n👤 Профиль пользователя с возможностью изменения языка интерфейса.",
+        "link": "https://youtu.be/H1cVqO_BVzY?si=pMEzGcSGqxEvNVYJ",
+        "price": "2 000 $",
+        "general_photo": "/api/static/projects/98/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/98/2.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Website for a delivery service",
+        "project_name_ru": "Сайт для службы доставки из США в СНГ",
+        "description": " 🌍 The website provides a convenient service for sending parcels from the USA to CIS countries.\n📦 The ability to enter a tracking number, which redirects to the tracking page for delivery status.\n💰 The cost calculator calculates the delivery price based on the parcel's weight and destination, after which the order can be placed.\n📩 Order information is sent to a closed Telegram channel for further processing.\n✍️ The ability to electronically sign documents.\n🌐 Multilingual interface.\n⭐ A review system from Trustpilot is integrated.\n⚙️ An API has been developed for cost calculation and order processing.",
+        "description_ru": "🌍 Сайт предоставляет удобный сервис для отправки посылок из США в страны СНГ.\n📦 Возможность ввода трек-номера с перенаправлением на страницу для отслеживания доставки.\n💰 Калькулятор стоимости рассчитывает цену доставки на основе веса посылки и пункта назначения, после чего можно оформить заказ.\n📩 Информация о заказе отправляется в закрытый Telegram-канал для дальнейшей обработки.\n✍️ Возможность электронной подписи документов.\n🌐 Мультиязычный интерфейс.\n⭐ Подключена система отзывов о сервисе с Trustpilot.\n⚙️ Разработано API для расчета стоимости и оформления заказов.",
+        "link": "https://youtu.be/lYsZXnRe-YE?si=DdKoTTTM8H__Z4M7",
+        "price": "800 $",
+        "general_photo": "/api/static/projects/97/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/97/1.jpeg"
+        ]
+    },
+    {
+        "category": "Admin panels",
+        "category_ru": "Админ-панели",
+        "project_name": "Admin panel for the dating bot",
+        "project_name_ru": "Панель администратора для бота знакомств",
+        "description": " Functionality:\n🔍 User search by various criteria.\n🚫 User blocking, with the option to unblock.\n✏️ Editing – allows making changes to the user's profile.\n🖼️ Deleting photos and videos of the user that violate the platform's rules or policies.\n❌ Deleting the user's account.\n👁️ View uploaded photos and videos of the user to assess their compliance with the platform's rules.",
+        "description_ru": "Функционал:\n🔍  Поиск пользователей по различным критериям.\n🚫  Блокировка пользователя, с возможностью снятия блокировки.\n✏️ Редактирование – позволяет вносить изменения в профиль пользователя .\n🖼️ Удаление фото и видео пользователя, которые нарушают правила или политику платформы.\n❌ Удаление учетной записи пользователя.\n👁️ Просмотр загруженных фото и видео пользователя для оценки их соответствия правилам платформы.",
+        "link": "https://youtu.be/4nEEOC6qKDk?si=CAlowMFGo-c4FzLs",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/96/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/96/1.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Script for Google Form",
+        "project_name_ru": "Разработка скрипта для уведомления о заполнении Google Формы",
+        "description": " ✍️ After the Google Form is filled out, notifications are automatically sent to a private Telegram channel, providing instant updates about new submissions.",
+        "description_ru": "✍️ После заполнения Google Формы уведомления автоматически отправляются в закрытый Telegram-канал, обеспечивая мгновенное информирование о новой заявке.",
+        "link": "https://youtu.be/49mKyfFlOjI?si=49ns6L4mX6ZsXqpo",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/95/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/95/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "\"Nearby\" Dating Telegram Bot Version 1.0",
+        "project_name_ru": "Telegram-бот знакомств «Рядом»",
+        "description": " 📊 Matches potential partners based on specified parameters: city, age, and gender.  \n👩‍❤️‍👨 Notifies users of matches in case of mutual interest.",
+        "description_ru": "📊 Подбирает потенциальных партнеров на основе указанных параметров: город, возраст и пол.\n👩‍❤️‍👨 Уведомляет пользователей о совпадениях в случае взаимной симпатии.",
+        "link": "https://youtu.be/RU97UuToxPQ?si=o_gX-xpymBOzc5Dn",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/94/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/94/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram bot Motorny",
+        "project_name_ru": "Telegram-bot Motorny",
+        "description": " 🚗 The bot provides the ability to decode data using the VIN code of your BMW or Mercedes vehicle.  \n🔎 It checks the vehicle's history on auctions in the USA and Europe.  \n🌐 It supports both English and Russian languages.",
+        "description_ru": "🚗 Бот предоставляет возможность расшифровать данные по VIN-коду вашего автомобиля BMW или Mercedes. \n🔎 Проверяет историю автомобиля на аукционах США и Европы. \n🌐 Поддерживает английский и русский языки.",
+        "link": "https://youtu.be/35Yu7r6Jz-A?si=n7cfkTaj9G-qjZ2M",
+        "price": "1 500 $",
+        "general_photo": "/api/static/projects/93/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/93/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Web App for Healthy Eating",
+        "project_name_ru": "Web app приложение для здорового питания",
+        "description": " 📸 Identifies the content of calories, proteins, fats, carbohydrates, bread units, and glycemic index of food products from their photographs.  \n📆 Saves the history of dishes in a food diary for all days.",
+        "description_ru": "📸 Определяет содержание калорий, белков, жиров, углеводов, хлебных единиц и гликемического индекса продуктов питания по их фотографии. \n📆Сохраняет в дневник питания историю блюд за все дни.",
+        "link": "https://youtu.be/GjjPMLj4Z7k?si=ErFcHL6J98i2NQ_I",
+        "price": "1 300 $",
+        "general_photo": "/api/static/projects/92/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/92/2.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for Sprite Payment System",
+        "project_name_ru": "Сайт для компании Sprite Payment System",
+        "description": " 📱Adapted mobile version",
+        "description_ru": "📱Адаптивная мобильная версия",
+        "link": "https://youtu.be/eJM-ekEtyPs?si=gRQZzkzbgo0xNsEo",
+        "price": "500 $",
+        "general_photo": "/api/static/projects/91/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram-bot Tiki Toki",
+        "project_name_ru": "Telegram-bot Tiki Toki",
+        "description": " 📥 After subscribing to the channel, the bot allows you to download videos from links on YouTube, TikTok, and Instagram.",
+        "description_ru": "✅После подписки на канал бот предоставляет возможность скачивать видео по ссылкам с YouTube, TikTok и Instagram",
+        "link": "https://youtu.be/UIoH1fHT85U?si=h98wUXwf8uFGlHZV",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/90/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/90/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Bot with Mini App 'RealtBobr'",
+        "project_name_ru": "Telegram-бот с mini app «RealtBobr»",
+        "description": " 🏠 In the mini app, users can set parameters for housing search, such as city, number of rooms, cost, location, area, floor, and year of construction. 📲 All found options will be sent to the user through the bot.",
+        "description_ru": "🏠 В mini app пользователи могут установить параметры поиска жилья, такие как город, количество комнат, стоимость, расположение, площадь, этаж и год постройки. \n📲 Все найденные варианты будут отправлены пользователю через бота.",
+        "link": "https://youtu.be/i4JIbpRvKoQ?si=w6cciV7oghP0h-fm",
+        "price": "1 050 $",
+        "general_photo": "/api/static/projects/89/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/89/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'QuantumMute'",
+        "project_name_ru": "Telegram-бот «QuantumMute»",
+        "description": " 💸 The bot provides the ability to purchase a subscription for 1, 2, or 3 months to a VPN server in the Netherlands 🔑 After subscribing, the user receives a VPN access key.",
+        "description_ru": "💸 Бот предоставляет возможность покупки подписки на 1,2 или 3 месяца к VPN серверу в Нидерландах\n🔑 После оформления подписки пользователю предоставляется ключ доступа к VPN",
+        "link": "https://youtu.be/FOTSru3SbAI?si=rB4JLH9sF5SdbJa_",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/88/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/88/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'ProDvizh'",
+        "project_name_ru": "Telegram-бот «ПроДвиж»",
+        "description": " Instagram analytics bot for marketers📈: 🎬 Downloads any media content from Instagram, YouTube, TikTok, and Pinterest by link 💡 Generates content ideas and accompanying texts #️⃣ Provides hashtags based on keywords and the most frequently used analogs 📍 Provides information on the latest geolocations related to the submitted account.",
+        "description_ru": "Бот аналитики Instagram для маркетологов📈: \n🎬 Скачивает любой медиа контент из Instagram, YouTube, TikTok и Pinterest по ссылке \n💡 Генерирует идеи для контента и тексты к ним\n#️⃣  Выдает хештеги по ключевому слову и наиболее часто используемые с ним аналоги\n📍 Предоставляет информацию о последних геолокациях, связанных с отправленным аккаунтом",
+        "link": "https://youtu.be/UBuZ4Geg6jU?si=tg7cgfV8QBnXWeIs",
+        "price": "1 050 $",
+        "general_photo": "/api/static/projects/87/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/87/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Sugar Pulse' with Mini App",
+        "project_name_ru": "Telegram-bot «Sugar Pulse» с mini app",
+        "description": " 📸 The bot allows determining the calorie content, proteins, fats, carbohydrates, bread units, and glycemic index of food products based on their photos. 🍽️ Provides a food diary feature with a history of dishes for all days and generates a general report for each day. ❓A section with frequently asked questions is available in the mini app.",
+        "description_ru": "📸 Бот позволяет определить содержание калорий, белков, жиров, углеводов, хлебных единиц и гликемического индекса продуктов питания по их фотографии.\n🍽️ Предоставляет возможность ведения дневника питания с сохранением истории блюд за все дни, а также генерирует общий отчет по каждому дню.\n❓В mini app доступен раздел с часто задаваемыми вопросами.",
+        "link": "https://youtu.be/JUChrxgJOH0?si=DDpLXm2a4nTOz5vz",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/86/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/86/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot VKaudio",
+        "project_name_ru": "Телеграм-бот VKaudio",
+        "description": " 🎧 The bot searches for music tracks on the VKontakte social network and provides the option to download them.",
+        "description_ru": "🎧Бот осуществляет поиск музыкальных треков в социальной сети ВКонтакте и предоставляет возможность их скачивания.",
+        "link": "https://youtu.be/6wnSePbRRhw?si=SzCRC3vbrBZid-eL",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/85/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/85/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Bot Tarot with Mini App",
+        "project_name_ru": "Telegram-bot Таро с mini app",
+        "description": " 🔮 The application performs a tarot card spread, interprets the results using GPT, and after verification by a tarot reader, sends the interpretation via Telegram. The interpretation is also saved in the archive in the mini app. 🛒 The app allows the purchase of crystals for conducting spreads.",
+        "description_ru": "🔮Приложение производит расклад карт Таро, интерпретирует результаты с помощью GPT и после проверки таролога отправляет расшифровку в Telegram. Также расшифровка сохраняется в архиве в mini app. \n🛒В приложении есть возможность покупки кристаллов для проведения раскладов.",
+        "link": "https://youtu.be/orYvs773_II?si=j52jaHVWbH2JTvlh",
+        "price": "1 050 $",
+        "general_photo": "/api/static/projects/84/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/84/1.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Bot for Running Contests",
+        "project_name_ru": "Telegram-bot для проведения конкурсов",
+        "description": " 🤖 This bot automatically checks whether participants meet the conditions of contests held on social media. 🧑‍💻 Through the admin panel, contests and tasks can be created, such as subscribing to a channel, leaving a comment, and reacting. 🌐 The automated checking system works with YouTube, Instagram, VK, and Telegram.",
+        "description_ru": "🤖Этот бот автоматически проверяет выполнение участниками условий конкурсов, проводимых в социальных сетях.\n🧑‍💻Через панель администратора можно создавать конкурсы и задания к ним: \n- подписаться на канал\n- оставить комментарий \n- поставить реакцию\n🌐Система автоматической проверки работает с YouTube, Instagram, VK и Telegram.",
+        "link": "https://youtu.be/7reROG4eIe8?si=VVU8KdehG-klGFoi",
+        "price": "1 050 $",
+        "general_photo": "/api/static/projects/83/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/83/2.jpeg"
+        ]
+    },
+    {
+        "category": "Web App",
+        "category_ru": "Web App",
+        "project_name": "Telegram Bot for Financial App",
+        "project_name_ru": "Telegram-bot финансового приложения",
+        "description": " Bot functionality: 🔄 Exchange rubles (RUB), dollars ($), euros (€), and cryptocurrency (USDT) for Indonesian rupiah (IDR) and receive cash at ATMs and stores across Indonesia. 💰 Pay for purchases on international services with rubles (RUB) and cryptocurrency (USDT).",
+        "description_ru": "Функционал бота:\n🔄Обменять рубли (RUB), доллары ($), евро (€) и криптовалюту (USDT) на индонезийские рупии  (IDR) и получить наличные в банкоматах и магазинах по всей Индонезии \n💰Оплачивать покупки на международных сервисах за рубли (RUB) и криптовалюту (USDT)",
+        "link": "https://youtu.be/u0k_cVBsKCg?si=stq5ypleY7oQfGtq",
+        "price": "6 250 $",
+        "general_photo": "/api/static/projects/82/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/82/1.jpeg",
+            "/api/static/projects/82/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot for Subscription Sales",
+        "project_name_ru": "Telegram-бот для продажи подписок",
+        "description": " 📥 The bot provides a subscription to a weight loss or mass gain course for 1, 2, or 3 months. 🔓 After purchasing a subscription, the user gets access to a closed Telegram channel.",
+        "description_ru": "📥Бот предоставляет подписку на курс по похудению или набору  массы на 1, 2 или 3 месяца. \n🔓После покупки подписки пользователю открывается доступ к закрытому Telegram-каналу.",
+        "link": "https://youtu.be/gjzSJJz3_oA?si=vepw5f7N6RBqNj24",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/81/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/81/1.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing Page for Lady_Nat Workshop",
+        "project_name_ru": "Лендинг для мастерской Lady_Nat",
+        "description": " Landing page for Lady_Nat handmade workshop on WordPress CMS. Mobile-friendly version.",
+        "description_ru": "Лендинг для мастерской изделий ручной работы Lady_Nat на cms WordPress\nАдаптированная мобильная версия",
+        "link": "https://youtu.be/lbMiedKMeNo",
+        "price": "200 $",
+        "general_photo": "/api/static/projects/77/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/77/1.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "KEIN",
+        "project_name_ru": "KEIN",
+        "description": " Online store for automotive parts. Built on WordPress CMS.",
+        "description_ru": "Интернет-магазин автомобильных запчастей.\nВыполнен на cms WordPress",
+        "link": "https://youtu.be/6SCxy1MV-2w?si=jzBTFMHxECdmS_ef",
+        "price": "850 $",
+        "general_photo": "/api/static/projects/76/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/76/1.jpeg",
+            "/api/static/projects/76/2.jpeg",
+            "/api/static/projects/76/3.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for LIMERENCE Beauty Salon",
+        "project_name_ru": "Сайт для салона красоты LIMERENCE",
+        "description": " Turnkey website for the LIMERENCE beauty salon. Developed on WordPress CMS with a booking system. Mobile-responsive version.",
+        "description_ru": "Сайт под ключ для салона красоты LIMERENCE\nРазработан на cms WordPress, подключена система бронирования\nАдаптивная мобильная версия",
+        "link": "https://youtu.be/I7MchNJZyYE",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/73/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for DomStroy Repair Company",
+        "project_name_ru": "Сайт для компании по ремонту ДомСтрой",
+        "description": " Turnkey website for \"DomStroy\" repair services company. Developed on WordPress CMS. Mobile-responsive version.",
+        "description_ru": "Сайт под ключ для компании, оказывающей услуги ремонта \"ДомСтрой\"\nРазработан на cms WordPress\nАдаптированная мобильная версия",
+        "link": "https://youtu.be/ihWO4_sYstU",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/72/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for SLED.ACADEMY",
+        "project_name_ru": "Сайт для кусов SLED.АСАDEMY",
+        "description": " Turnkey website for the SLED.ACADEMY educational center. Developed on WordPress CMS. Mobile-responsive version.",
+        "description_ru": "Сайт под ключ для курсов образовательного центра SLED.ACADEMY.\nРазработан на cms WordPress.\nАдаптированная мобильная версия",
+        "link": "https://youtu.be/SLIFKdTlJdM",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/71/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot for Body Parameters Control",
+        "project_name_ru": "Telegram-бот контроля параметров тела",
+        "description": " Digital assistant for body parameters analysis and control. Allows tracking height, weight, and body part volumes to monitor results. Developed in Python.",
+        "description_ru": "Цифровой помощник для анализа и контроля параметров тела. Позволяет фиксировать показатели роста, веса, а также объёмы частей тела для контроля результатов.\nРазработан на языке Python.",
+        "link": "https://youtu.be/vI-iK1fhrT0",
+        "price": "150 $",
+        "general_photo": "/api/static/projects/70/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/70/1.jpeg",
+            "/api/static/projects/70/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "PAYGATEWAYLK",
+        "project_name_ru": "\"PAYGATEWAYLK\"",
+        "description": " Personal account for the PAYGATWAY payment system. Main features: - Billing: Allows clients to generate invoices for their buyers directly through the payment system. - Payment management: Clients can track, control, and manage their payments. - Security: Ensures secure payments and personal data protection. - Multiple currency support: Supports different currencies, making it convenient for clients to issue and receive payments in their preferred currency. - Payment method variety: Supports various methods such as bank cards, e-wallets, and bank transfers.",
+        "description_ru": "Личный кабинет платёжной системы PAYGATWAY \nОсновные функции:\n- Выставление счетов: Это ключевая функция, которая позволяет клиентам выставлять счета своим покупателям напрямую через платежную систему. \n- Управление платежами: Клиенты могут отслеживать, контролировать и управлять своими платежами через личный кабинет. Это включает в себя возможность просматривать историю платежей, статус текущих платежей и т.д.\n- Безопасность: Личный кабинет платежной системы обеспечивает безопасность платежей и персональных данных клиента. \n- Поддержка различных валют: Платежная система поддерживает различные валюты, что позволяет клиентам выставлять счета и принимать платежи в валюте, которая им наиболее удобна.\n- Поддержка множества платежных методов: Клиенты могут выбирать из различных платежных методов, включая банковские карты, электронные кошельки, банковские переводы и т.д. для удобства своих покупателей.",
+        "link": "https://youtu.be/71JyTAQ579M",
+        "price": "1 600 $",
+        "general_photo": "/api/static/projects/69/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/69/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot Ban_Bot",
+        "project_name_ru": "Telegram-бот Ban_Bot",
+        "description": " Telegram temporary ban bot. The Ban_Bot allows the admin to temporarily block chat participants who violate rules.",
+        "description_ru": "Бот временного бана участников чата telegram. Благодаря telegram-бот Ban_Bot администратор может временно блокировать участников чата, нарушивших правила.",
+        "link": "https://youtu.be/A10tSyjz_-k",
+        "price": "150 $",
+        "general_photo": "/api/static/projects/68/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/68/1.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Proposal Sending Module",
+        "project_name_ru": "Модуль для отправки предложений",
+        "description": " Module for sending commercial offers via WhatsApp. After filling out the form, the client automatically receives a commercial offer via WhatsApp.",
+        "description_ru": "Модуль для отправки коммерческих предложений на WhatsApp. После заполнения формы клиент автоматически получает коммерческое предложение в WhatsApp",
+        "link": "https://youtu.be/fvjh-ibzbFY",
+        "price": "150 $",
+        "general_photo": "/api/static/projects/67/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/67/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Answers from SJBody'",
+        "project_name_ru": "Telegram-бот \"Ответы от SJBody\"",
+        "description": " Telegram bot allows sending a paid question to a blogger and receiving a paid response in a fast-track mode as a text, voice, or video message. Developed in Python.",
+        "description_ru": "Telegram-бот позволяет отправить платный вопрос лично блогеру, и получить платный ответ в ускоренном режиме в виде текстового, голосового или видеосообщения.\nРазработан на языке программирования Python",
+        "link": "https://youtu.be/29Om1IzKeoc",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/66/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/66/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot for Contests and Prizes",
+        "project_name_ru": "Telegram-бот конкурсов и призов",
+        "description": " Telegram bot allows conducting automated prize draws with condition checks and automatic validation. Developed in Python.",
+        "description_ru": "Telegram-бот позволяет составлять автоматизированные розыгрыши призов от блогеров с выполнением условий и их автоматической проверкой.\nРазработан на языке программирования Python",
+        "link": "https://youtu.be/h4x_GwEMOF4",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/65/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/65/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot for Dating Lemonade",
+        "project_name_ru": "Telegram-бот знакомств Люмонад",
+        "description": " Telegram bot with a dating service using video messages instead of photos and descriptions. Written in Python.",
+        "description_ru": "Telegram-бот с сервисом для знакомств с использованием видеосообщений вместо фото и описания\nНаписан на языке Python",
+        "link": "https://www.youtube.com/watch?v=olo7U8cL_mA",
+        "price": "850 $",
+        "general_photo": "/api/static/projects/64/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/64/2.jpeg",
+            "/api/static/projects/64/3.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing Page Layout from Design",
+        "project_name_ru": "Вёрстка лендинга по макету",
+        "description": " Landing page development for a consulting company based on ADOBE XD mockup.",
+        "description_ru": "Вёрстка лендинга для консалтинговой компании по макету ADOBE XD",
+        "link": "https://youtu.be/bNwoBdNnk28",
+        "price": "250 $",
+        "general_photo": "/api/static/projects/63/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/63/1.jpeg",
+            "/api/static/projects/63/2.jpeg",
+            "/api/static/projects/63/3.jpeg",
+            "/api/static/projects/63/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website Layout for Straterra from Figma Design",
+        "project_name_ru": "Вёрстка сайта Straterra по макету Figma",
+        "description": " Website development based on Figma mockup.",
+        "description_ru": "Вёрстка сайта по макету из Figma",
+        "link": "https://youtu.be/0XLbfhf8lus",
+        "price": "150 $",
+        "general_photo": "/api/static/projects/62/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/62/2.jpeg",
+            "/api/static/projects/62/3.jpeg",
+            "/api/static/projects/62/4.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "HR-BOOSTER AI",
+        "project_name_ru": "HR-BOOSTER AI",
+        "description": " GPT-based chatbot providing HR management assistance. Developed in Python.",
+        "description_ru": "Чат-бот, работающий на основе GPT, предоставляющий помощь в HR- менеджменте\nРазработан на языке Python",
+        "link": "https://youtu.be/dAdWZfDYiDk",
+        "price": "250 $",
+        "general_photo": "/api/static/projects/61/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/61/2.jpeg",
+            "/api/static/projects/61/3.jpeg",
+            "/api/static/projects/61/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Payment Gateway for Business 'PAYGATEWAY'",
+        "project_name_ru": "Платёжный шлюз для бизнеса \"PAYGATEWAY\"",
+        "description": " Website development for a payment system. Built on WordPress CMS. Features a commission calculation calculator.",
+        "description_ru": "Разработка сайта для платёжной системы. Разработан на cms WordPress. Из особенностей - калькулятор расчёта комиссии.",
+        "link": "https://youtu.be/D_OrJO8vApU",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/60/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/60/2.jpeg",
+            "/api/static/projects/60/3.jpeg",
+            "/api/static/projects/60/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Auto Service Website 'ARTIKAR-N'",
+        "project_name_ru": "Сайт автосервиса \"АРТИКАР-Н\"",
+        "description": " Website for car service, auto parts store, and car wash. Built on WordPress CMS. Mobile-responsive version.",
+        "description_ru": "Сайт для автосервиса, магазина автозапчастей и автомойки. Разработан на cms WordPress. \nАдаптированная мобильная версия",
+        "link": "https://youtu.be/jgUuwkZVNR8",
+        "price": "650 $",
+        "general_photo": "/api/static/projects/59/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/59/2.jpeg",
+            "/api/static/projects/59/3.jpeg",
+            "/api/static/projects/59/4.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "System 'Marathon Bot'",
+        "project_name_ru": "Система \"Марафон-бот\"",
+        "description": " Telegram bot with a functional admin panel for receiving video reports from marathon participants. Works with a general group where users send their videos.",
+        "description_ru": "Telegram-бот с функциональной административной панелью, предназначенный для приема видеоотчётов о выполненных заданиях марафона от пользователей. Работает в связке с общей группой, куда пользователи отправляют видео",
+        "link": "https://youtu.be/3aqP4mYQda4",
+        "price": "250 $",
+        "general_photo": "/api/static/projects/58/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/58/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Diet'",
+        "project_name_ru": "Telegram-бот \"Диета\"",
+        "description": " Telegram bot for calorie control and recipe search. Calculates daily calorie intake and tracks consumed calories for maintaining a healthy diet. Written in Python.",
+        "description_ru": "Telegram-бот для контроля калорий и поиска рецептов. Рассчитывает дневную норму калорий и учитывает потребленные калории для поддержания здорового питания.\nНаписан на языке Python",
+        "link": "https://youtu.be/1Vv2Wbn4zFw",
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/57/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/57/1.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Payment System for SJBody Website",
+        "project_name_ru": "Платёжная система для сайта SJBody",
+        "description": " Payment system for training payments on SJBody website.",
+        "description_ru": "Платёжная система для оплаты тренировок на сайте SJBody",
+        "link": "https://youtu.be/eofwnNeF8W8",
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/56/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/56/1.jpeg"
+        ]
+    },
+    {
+        "category": "Software systems",
+        "category_ru": "Программные комплексы",
+        "project_name": "Training Complex 'Pokemon Battle'",
+        "project_name_ru": "Учебный комплекс \"Битва покемонов\"",
+        "description": " Educational-methodical complex for software testing engineers training, called \"Pokémon Battle\". Developed using React and Flask.",
+        "description_ru": "Учебно-методический комплекс для обучения инженеров по тестированию программного обеспечения \"Битва покемонов\"\nПозволяет обучать инженеров по тестированию программного обеспечения. \nРазработан при использовании технологии react и flask",
+        "link": "https://www.youtube.com/watch?v=pIyb_BBqn20",
+        "price": "5 200 $",
+        "general_photo": "/api/static/projects/55/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/55/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'NEUROBOT'",
+        "project_name_ru": "Telegram-бот \"НЕЙРОБОТ\"",
+        "description": " Telegram bot integrated with five neural networks: 1. Voice-to-text neural network. 2. Text-to-speech neural network. 3. Image generation neural network. 4. Animation and speech generation for images. 5. Chat GPT. Developed in Python.",
+        "description_ru": "Telegram-бот представляет собой многофункциональную систему, интегрированную с пятью нейронными сетями: 1. Нейросеть для перевода голоса в текст. 2. Нейросеть для озвучивания текста. 3. нейросеть для генерации изображений. 4. Нейросеть для анимации и озвучки изображений. 5. CHAT GPT.\nНаписан на языке Python",
+        "link": "https://youtu.be/mZ6Utb8OUEo",
+        "price": "2 100 $",
+        "general_photo": "/api/static/projects/54/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/54/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "SJBody Program Review Bot",
+        "project_name_ru": "Бот отзывов о программах SJBody",
+        "description": " Telegram bot for sending video reviews of workout programs or other products. The review is automatically sent to a review group. Written in Python.",
+        "description_ru": "Telegram-бот отзывов позволяет отправлять отзыв видеосообщением о программах тренировок или других продуктах. Отзыв автоматически отправляется в группу отзывов.\nНаписаны на языке Python.",
+        "link": "https://youtu.be/6XeKsFdtFOc",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/53/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/53/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "SJBody Report Control Bot",
+        "project_name_ru": "Бот контроля отчетов SJBody",
+        "description": " Telegram bot for tracking weight. Allows recording and tracking weight data. Sends motivational video messages when results improve or worsen.",
+        "description_ru": "Telegram-бот, позволяющий пользователю контролировать свой вес. Предоставляет функции для записи и отслеживания данных о своем весе. При улучшении или ухудшении результата бот присылает мотивирующее видеосообщение.",
+        "link": "https://youtu.be/7RmHTm2CZUc",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/52/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/52/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Global VPN'",
+        "project_name_ru": "Telegram-бот \"Global VPN\"",
+        "description": " Telegram bot for easily purchasing VPN server access for the Netherlands, South Korea, USA, China, and Japan for OpenVPN. Developed in Python.",
+        "description_ru": "Telegram-бот, позволяющий с легкостью купить доступ к VPN-серверам Нидерландов, Кореи, США, Китая и Японии для OpenVPN.\nНаписан на языке Python",
+        "link": "https://youtu.be/dUUiklsFv10",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/51/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/51/1.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "All Events in Your City",
+        "project_name_ru": "Все мероприятия твоего города",
+        "description": " Telegram bot to find and post all city events, including concerts, exhibitions, festivals, and sports events. Written in Python.",
+        "description_ru": "Telegram-бот, позволяющий узнавать и публиковать все мероприятия города. Концерты, выставки, фестивали, спортивные мероприятия.\nНаписан на языке Python",
+        "link": "https://youtu.be/nWL51BDgBPk",
+        "price": "1 600 $",
+        "general_photo": "/api/static/projects/50/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/50/1.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "ALFA TRANS STROY",
+        "project_name_ru": "АЛЬФА ТРАНС СТРОЙ",
+        "description": " Website for a company providing cargo transportation equipment. Developed on WordPress CMS. Mobile-responsive version.",
+        "description_ru": "Сайт компании по предоставлению оборудования для транспортировки грузов. Разработан на cms WordPress\nАдаптированная мобильная версия",
+        "link": "https://youtu.be/xHiLENsBcEs",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/49/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/49/2.jpeg",
+            "/api/static/projects/49/3.jpeg",
+            "/api/static/projects/49/4.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Wheel of Fortune!'",
+        "project_name_ru": "Telegram-бот \"Колесо удачи!\"",
+        "description": " Telegram bot with the \"Wheel of Fortune\" feature. Users can spin the wheel and win various prizes. Developed in Python.",
+        "description_ru": "Telegram-бот реализует функционал \"Колеса Фортуны\". Пользователи могут воспользоваться функцией вращения колеса, где предусмотрена возможность выигрыша различных призов.\nНаписан на языке Python",
+        "link": "https://youtu.be/yyYqgmYNOkI",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/48/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/48/1.jpeg",
+            "/api/static/projects/48/3.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Account Generator",
+        "project_name_ru": "Автогенератор аккаунтов",
+        "description": " Account auto-generator for Android app to earn referral rewards. Runs multi-threaded to create multiple accounts simultaneously. Saves login and password data. Automatically generates email addresses using Temp Mail API. Uses proxy servers during registration.",
+        "description_ru": "Автогенератор аккаунтов на Python в приложении на Android для получения реферальных вознаграждений.\nРаботает в мульти потоке, т.е. одновременно создаёт несколько аккаунтов.\nСохраняет все данные входа в аккаунт: логины и пароли от них.\nАвтоматически генерирует почтовые ящики с помощью API Temp mail.\nПри регистрация использует прокси-сервера",
+        "link": "https://youtu.be/CK6AMT9SelM",
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/47/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/47/2.jpeg",
+            "/api/static/projects/47/3.jpeg",
+            "/api/static/projects/47/4.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "Automation Script for Blogger SJBODY",
+        "project_name_ru": "Скрипт автоматизации для блогера SJBODY",
+        "description": " Automates adding user data to Google Sheets for purchased services on the website and creates new tables for data on demand. Written in Python using Google API and Tilda API.",
+        "description_ru": "Автоматизирует добавление данных пользователей в Google таблицу, купивших услугу на сайте, а также автоматически создаёт новые таблицы для данных по запросу.\nЯзык программирования python\nAPI Google\nAPI Tilda",
+        "link": null,
+        "price": "200 $",
+        "general_photo": "/api/static/projects/46/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/46/2.jpeg",
+            "/api/static/projects/46/3.jpeg",
+            "/api/static/projects/46/4.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "System 'Meta-Market'",
+        "project_name_ru": "Система «Meta-Market»",
+        "description": " System for synchronizing stock balances and prices between Sima-land.ru and \"My Warehouse\" system. Managed by a bot. Written in Python.",
+        "description_ru": "Система обмена синхронизации остатков товаров и их цены между сайтом Sima-land.ru и системой «Мой склад», а также системой «Моя посуда» и «Мой склад». Управляется с помощью бота.\nНаписана на языке Python",
+        "link": "https://www.youtube.com/watch?v=vzTbE86Dn7o",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/45/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/45/2.jpeg",
+            "/api/static/projects/45/3.jpeg"
+        ]
+    },
+    {
+        "category": "Script Creation",
+        "category_ru": "Создание скриптов",
+        "project_name": "System 'Parts Import'",
+        "project_name_ru": "Система «Parts import»",
+        "description": " Product import system from Excel to an online store. Managed by Telegram bot. Only administrators can operate the system. Written in Python.",
+        "description_ru": "Функционал системы:\nСистема по импорту товаров из exel в интернет-магазин. Управляется с помощью Telegram-бота. Системой могут управлять только администраторы.\nНаписана на языке Python",
+        "link": "https://www.youtube.com/watch?v=nOYXyuYS0Js",
+        "price": "300 $",
+        "general_photo": "/api/static/projects/44/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/44/1.jpeg",
+            "/api/static/projects/44/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Car Customs Duty Calculator Bot",
+        "project_name_ru": "Расчёт таможенной пошлины автомобиля бот",
+        "description": " Telegram bot to calculate car customs duties. Written in Python.",
+        "description_ru": "Telegram-бот, помогающий рассчитать таможенную пошлину автомобиля. Написан на языке Python",
+        "link": "https://youtu.be/5GjBFUGwgAA",
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/43/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/43/2.jpeg",
+            "/api/static/projects/43/3.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for 'LOFT-ZAVOD' Workshop",
+        "project_name_ru": "Сайт мастерской \"LOFT-ZAVOD\"",
+        "description": " Website for a loft-style furniture workshop. Built on WordPress CMS. Mobile-responsive version.",
+        "description_ru": "Сайт мастерской по изготовлению мебели в стиле лофт.Разработан на cms WordPress\nАдаптированная мобильная версия",
+        "link": "https://youtu.be/LETIPCyHx_Q",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/42/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/42/2.jpeg",
+            "/api/static/projects/42/3.jpeg",
+            "/api/static/projects/42/4.jpeg",
+            "/api/static/projects/42/5.jpeg"
+        ]
+    },
+    {
+        "category": "Mobile Applications",
+        "category_ru": "Мобильные приложения",
+        "project_name": "Android App 'Pokemon Battle'",
+        "project_name_ru": "Android-приложение «Битва покемонов»",
+        "description": " Android application for QA_studio’s educational complex to train software testers.",
+        "description_ru": "Android-приложение для учебно-методического комплекса компании QA_studio для обучения тестировщиков программного обеспечения",
+        "link": "https://www.youtube.com/watch?v=o9kkGy6Cd4k",
+        "price": "1 600 $",
+        "general_photo": "/api/static/projects/41/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/41/1.jpeg",
+            "/api/static/projects/41/2.jpeg",
+            "/api/static/projects/41/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Tetris Bot'",
+        "project_name_ru": "Telegram-бот «Тетрис бот»",
+        "description": " Telegram bot for Tetris game. Allows playing Tetris in Telegram and participating in tournaments with prize positions. Payment system integrated.",
+        "description_ru": "Функционал бота:\nБот для игры в тетрис\nTelegram-бот для игры в тетрис, а также проведения чемпионатов. Позволяет играть в тетрис в telegram и выходить в топ в таблице лидеров, участвовать в турнирах с призовыми местами. \nПодключена система оплаты",
+        "link": "https://www.youtube.com/watch?v=qGQKhwMFNyA",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/40/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/40/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'PAY for AI CHAT'",
+        "project_name_ru": "Telegram-бот «PAY for AI CHAT»",
+        "description": " Telegram bot for receiving payments to interact with the AI CHAT ecosystem bots. Accepts payments in cryptocurrency and credit cards for network usage rates.",
+        "description_ru": "Функционал бота: \nTelegram-бот по приёму платежей для взаимодействия с группой ботов экосистемы AI CHAT.\nПозволяет принимать платежи в криптовалюте и банковскими картами за тарифы для пользования нейросетями.",
+        "link": "https://www.youtube.com/watch?v=EGIAweSgg88",
+        "price": "400 $",
+        "general_photo": "/api/static/projects/39/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/39/1.jpeg",
+            "/api/static/projects/39/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Download Sites from Tilda'",
+        "project_name_ru": "Telegram-бот «Скачиваем сайты с тильда»",
+        "description": " Telegram bot for downloading websites from Tilda website builder. Saves the site in the archive and allows editing. Payment system integrated.",
+        "description_ru": "Функционал бота:\nБот построен на языке программирования python. \nTelegram-бот по скачиванию сайтов с конструктора Tilda. Бот позволяет скачать любой сайт с конструктора Tilda и редактировать его. При отправке ссылки на сайт бот сохраняет его в архив. \nК боту подключена система оплаты.",
+        "link": "https://www.youtube.com/watch?v=w9Sj9nW-m_Q",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/38/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/38/2.jpeg",
+            "/api/static/projects/38/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'M.D.S. for AI CHAT'",
+        "project_name_ru": "Telegram-бот «M.D.S. for AI CHAT»",
+        "description": " Telegram bot for generating images using popular neural networks like Midjourney, DALL-E, and Stable Diffusion. Written in Python. Payment system integrated.",
+        "description_ru": "Telegram-бот для генерации изображений с помощью популярных нейросетей Midjourney, DALL-E и Stable Diffusion\nНаписан на языке Python.\nПодключена платёжная система.",
+        "link": "https://www.youtube.com/watch?v=S3ygTI1U9qw",
+        "price": "650 $",
+        "general_photo": "/api/static/projects/37/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/37/2.jpeg",
+            "/api/static/projects/37/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'CYBERVOICE for AI CHAT'",
+        "project_name_ru": "Telegram-бот «CYBERVOICE for AI CHAT»",
+        "description": " Telegram bot with CYBERVOICE neural network. Allows text-to-speech with over 50 different voices. Written in Python. Payment system integrated.",
+        "description_ru": "Telegram-бот, работающий с нейросетью CYBERVOICE. Позволяет озвучить любое текстовое сообщение более чем 50 разными голосами.\nНаписан на языке Python.\nПодключена платёжная система.",
+        "link": "https://www.youtube.com/watch?v=W666tpUd_pw",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/36/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/36/2.jpeg",
+            "/api/static/projects/36/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot Global Chat GPT4",
+        "project_name_ru": "Telegram-бот Global Chat GPT4",
+        "description": " Global Chat GPT4 allows getting answers to a variety of questions, including term definitions, recipes, diet tips, document writing help, consultations on various fields of knowledge, and more. Just ask your question, and the bot will try to provide the information you need. Written in Python.",
+        "description_ru": "С помощью Global Chat GPT4 можно получить ответы на разнообразные вопросы, включая определения терминов, рецепты, советы по составлению диеты, помощь в написании документов, консультации по различным областям знаний и многое другое. Просто задай свой вопрос, и бот постарается предоставить тебе информацию, которая тебе нужна.\nНаписан на языке Python",
+        "link": "https://www.youtube.com/watch?v=Qhk3yYGh6JE",
+        "price": "400 $",
+        "general_photo": "/api/static/projects/35/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/35/1.jpeg",
+            "/api/static/projects/35/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'GPT4 for AI CHAT'",
+        "project_name_ru": "Telegram-бот «GPT4 for AI CHAT»",
+        "description": " Telegram bot for interacting with ChatGPT to get answers from the neural network. Written in Python. Payment system integrated.",
+        "description_ru": "Telegram-бот взаимодействия с ChatGPT, позволяющий получать ответы на вопросы от нейросети. \nНаписан на языке Pyhton.\nПодключена платёжная система.",
+        "link": "https://www.youtube.com/watch?v=tNqx_evKxos",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/34/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/34/1.jpeg",
+            "/api/static/projects/34/3.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Channel 'AI CHAT'",
+        "project_name_ru": "Telegram-канал «AI CHAT»",
+        "description": " Telegram channel for interaction between users and AI neural network bots \"CYBERVOICE for AI CHAT\", \"GPT4 for AI CHAT\", \"M.D.S. for AI CHAT\". Written in Python. Payment system integrated.",
+        "description_ru": "Telegram-канал для взаимодействия между пользователем и ботами нейросетей «CYBERVOICE for AI CHAT», «GPT4 for AI CHAT», «M.D.S. for AI CHAT»\nНаписан на языке Python\nПодключена платёжная система",
+        "link": "https://www.youtube.com/watch?v=mWJoOp6P7FA",
+        "price": "650 $",
+        "general_photo": "/api/static/projects/33/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/33/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Download Videos Here'",
+        "project_name_ru": "Telegram-бот \"Скачай видео тут\"",
+        "description": " Bot @sjsavebot allows downloading short videos from social networks, available with a subscription to the main channel. Developed in Python.",
+        "description_ru": "Бот @sjsavebot построен на языке программирования python. Имеет следующий функционал: позволяет скачать короткие видео с социальных сетей, можно использовать при наличии подписки на основной канал. Бот разработан по заказу фитнес-блогера Спартак.",
+        "link": "https://www.youtube.com/watch?v=kab-LHy26UQ",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/32/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/32/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Download Sites from Tilda'",
+        "project_name_ru": "Telegram-бот «Скачиваем сайты с тильда»",
+        "description": " Telegram bot for downloading websites from Tilda website builder. Saves the site in the archive and allows editing. Payment system integrated.",
+        "description_ru": "Функционал бота:\nБот построен на языке программирования python. \nTelegram-бот по скачиванию сайтов с конструктора Tilda. Бот позволяет скачать любой сайт с конструктора Tilda и редактировать его. При отправке ссылки на сайт бот сохраняет его в архив. \nК боту подключена система оплаты.",
+        "link": "https://www.youtube.com/watch?v=w9Sj9nW-m_Q",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/31/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/31/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot for Online Consultation",
+        "project_name_ru": "Telegram-бот онлайн консультирования",
+        "description": " Customer support bot system for online consultations with staff members. Written in Python.",
+        "description_ru": "Бот технической поддержки клиентов.\nПредставляет собой систему поддержки клиентов и онлайн-консультаций с распределением ролей между сотрудниками\nРазработан на языке Python",
+        "link": "https://www.youtube.com/watch?v=q4wdzDIyQo8",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/30/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/30/2.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram Bot 'Cars from Auctions'",
+        "project_name_ru": "Telegram-бот \"Авто с аукционов\"",
+        "description": " Telegram bot for searching cars at Japanese auctions. Written in Python.",
+        "description_ru": "Telegram-бот, позволяющий искать автомобили на аукционах Японии\nНаписан на языке Python",
+        "link": "https://youtube.com/watch?v=ie0tXt1b_XQ",
+        "price": "850 $",
+        "general_photo": "/api/static/projects/29/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/29/2.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "Football Gear Store",
+        "project_name_ru": "Магазин футбольной формы",
+        "description": " Online store for football jerseys on WordPress CMS. Features: Product catalog, payment systems, mobile-friendly design, shipping cost calculation, product filters, variable products.",
+        "description_ru": "Интернет магазин футбольной формы на cms wordpress \nОсновные характеристики \n+ Каталог товара \n+ Платежные системы \n+ Адаптивный дизайн\n+ Расчет стоимости доставки\n+ Фильтры товаров\n+ Вариативные товары",
+        "link": null,
+        "price": "100 $",
+        "general_photo": "/api/static/projects/28/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "Nasti Women's Clothing Store",
+        "project_name_ru": "Магазин женской одежды Nasti",
+        "description": " Online store on WordPress CMS. Features: Product catalog, payment systems, mobile-friendly design, shipping cost calculation, product filters, variable products.",
+        "description_ru": "Интернет магазин на cms wordpress\nОсновные характеристики\n+ Каталог товара\n+ Платежные системы\n+ Адаптивный дизайн",
+        "link": null,
+        "price": "200 $",
+        "general_photo": "/api/static/projects/27/general_photo.jpeg",
+        "gallery": []
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Wedding Photography Studio Website",
+        "project_name_ru": "Сайт свадебной фотостудии",
+        "description": " Telegram bot for online book store. Written in Python.",
+        "description_ru": "Сайт фотостудии на cms WordPress \nОсновные характеристики \n+ Каталог услуг \n+ Мультиязычность\n+ Адаптивный дизайн\n+ Сео оптимизация\n+ Фото галерея",
+        "link": null,
+        "price": "50 $",
+        "general_photo": "/api/static/projects/26/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/26/1.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for 'Vizavi' Company",
+        "project_name_ru": "Сайт компании \"Визави\"",
+        "description": " Telegram bot for finding discounts for sportswear and shoes. Written in Python.",
+        "description_ru": "Сайт компании по оказанию услуг в регистрации брака в Дании на cms wordpress \nОсновные характеристики \n+ Новостной блок\n+ Платежные системы \n+ Адаптивный дизайн\n+ Интеграция с соц сетями",
+        "link": null,
+        "price": "50 $",
+        "general_photo": "/api/static/projects/25/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/25/1.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Publishing Portal 'Vremya' Newspaper",
+        "project_name_ru": "Портал издательства газеты \"Время\"",
+        "description": " Telegram bot for finding discounts in fashion stores. Written in Python.",
+        "description_ru": "Портал издательства газеты  \"Время\" на WordpRess в светлой и темной темах.\nЧто было сделано: встроенная система редактирования и добавления новостей для журналистов и редакторов, личные блоги, мероприятия, адаптивная мобильная версия, фильтр по новостям, погода, курс валют, поиск по сайту, лента новостей. \nВозможность оценки новостей (лайки, дизлайки), \"Поделиться в соц.сетях\".\nДля ускоренной загрузки новостей сделана \"ленивая\" загрузка контента.",
+        "link": null,
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/24/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/24/2.jpeg",
+            "/api/static/projects/24/3.jpeg",
+            "/api/static/projects/24/4.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Garant",
+        "project_name_ru": "Гарант",
+        "description": " Telegram bot for online store of sports equipment. Written in Python.",
+        "description_ru": "Лендинг для центра юридической помощи \"Гарант\" на WordpPess.\nЧто было сделано: формы заявки, интеграция заявок с amoCRM, логотип, адаптивная мобильная версия, отзывы, карта, соц.сети.",
+        "link": null,
+        "price": "150 $",
+        "general_photo": "/api/static/projects/23/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/23/1.jpeg",
+            "/api/static/projects/23/2.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Apa-Service",
+        "project_name_ru": "Апа-Сервис",
+        "description": " Telegram bot for providing notifications of new sales. Written in Python.",
+        "description_ru": "Сайт для клининга \"Апа-Сервис\" на WordpPess.\nЧто было сделано: формы заявки, блог, адаптивная мобильная версия, слайдер с акциями, визуализация квартиры с подсказками",
+        "link": null,
+        "price": "250 $",
+        "general_photo": "/api/static/projects/22/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/22/2.jpeg",
+            "/api/static/projects/22/3.jpeg",
+            "/api/static/projects/22/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Night Express",
+        "project_name_ru": "Ночной экспресс",
+        "description": " Telegram bot for training subscription sales. Written in Python.",
+        "description_ru": "Сайт для транспортной компании \"Ночной экспресс\".\nЧто было сделано: формы заявки, онлайн-чат, попапы, калькулятор, блог,  выбор города, адаптивная мобильная версия, слайдер, визуализация карты и подсказками, отзывы, карта с филиалами",
+        "link": null,
+        "price": "350 $",
+        "general_photo": "/api/static/projects/21/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/21/2.jpeg",
+            "/api/static/projects/21/3.jpeg",
+            "/api/static/projects/21/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for Auto Service in Mytishchi",
+        "project_name_ru": "Сайт для автосервиса в Мытищах",
+        "description": " Telegram bot for purchasing fitness subscriptions. Written in Python.",
+        "description_ru": "Что было сделано: сайт + каталог товаров, формы заявки, онлайн-чат, адаптивная мобильная версия, слайдер, галереи, логотип, карта",
+        "link": null,
+        "price": "300 $",
+        "general_photo": "/api/static/projects/20/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/20/2.jpeg",
+            "/api/static/projects/20/3.jpeg",
+            "/api/static/projects/20/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "B2btransfer",
+        "project_name_ru": "B2btransfer",
+        "description": " Telegram bot for purchasing sports equipment subscriptions. Written in Python.",
+        "description_ru": "Сайт для заказа трансфера \"B2btransfer.ru\" на WordPress на двух языках. \nЧто было сделано: двухязычный на русском и английском языках сайт, формы заявки с датами, адаптивная мобильная версия, логотип, отзывы",
+        "link": null,
+        "price": "200 $",
+        "general_photo": "/api/static/projects/19/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/19/2.jpeg",
+            "/api/static/projects/19/3.jpeg",
+            "/api/static/projects/19/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Website for Dentistry",
+        "project_name_ru": "Сайт для стоматологии",
+        "description": " Telegram bot for identifying various food products by barcode and providing nutritional information.",
+        "description_ru": "Что было сделано: формы заявки, онлайн-чат, адаптивная мобильная версия, слайдер, галерея, видео, прайс, отзывы, карта",
+        "link": null,
+        "price": "200 $",
+        "general_photo": "/api/static/projects/18/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/18/2.jpeg",
+            "/api/static/projects/18/3.jpeg",
+            "/api/static/projects/18/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "Center-Hotel",
+        "project_name_ru": "Центр-Отель",
+        "description": " Telegram bot for tracking food calories. Written in Python.",
+        "description_ru": "Сайт для мини отеля \"Центр-Отель\".\nЧто было сделано: мультиязычный сайт, формы бронирования номера, адаптивная мобильная версия, слайдеры, галереи, прайс, отзывы, карта",
+        "link": null,
+        "price": "300 $",
+        "general_photo": "/api/static/projects/16/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/16/2.jpeg",
+            "/api/static/projects/16/3.jpeg",
+            "/api/static/projects/16/4.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "Website for Designer T-Shirts",
+        "project_name_ru": "Сайт магазина дизайнерских футболок",
+        "description": " Telegram bot for finding discounts in supermarkets. Written in Python.",
+        "description_ru": "Выполнено: ИМ + конструктор принтов, подписка на новости, слайдер, адаптивная мобильная версия.",
+        "link": null,
+        "price": "550 $",
+        "general_photo": "/api/static/projects/15/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/15/2.jpeg",
+            "/api/static/projects/15/3.jpeg",
+            "/api/static/projects/15/4.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "GorVetZdrav",
+        "project_name_ru": "ГорВетЗдрав",
+        "description": " Telegram bot for tracking personal expenses. Written in Python.",
+        "description_ru": "Сайт ветеринарной клиники на системе управления WordPress",
+        "link": "https://youtu.be/hMjnUUE8TLg",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/14/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/14/2.jpeg",
+            "/api/static/projects/14/3.jpeg",
+            "/api/static/projects/14/4.jpeg"
+        ]
+    },
+    {
+        "category": "Chatbot Development",
+        "category_ru": "Разработка чат-ботов",
+        "project_name": "Telegram bot for selecting cars from Chinese auctions",
+        "project_name_ru": "Telegram-бот по подбору автомобилей с аукционов Китая",
+        "description": "A Telegram bot that allows users to search for cars on Chinese auctions\nWritten in Python",
+        "description_ru": "Telegram-бот, позволяющий искать автомобили на аукционах Китая\nНаписан на языке Python",
+        "link": "https://youtu.be/zXlvz0EisFs?si=rktdbygDW0LbIF0s",
+        "price": "650 $",
+        "general_photo": "/api/static/projects/13/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/13/2.jpeg",
+            "/api/static/projects/13/3.jpeg"
+        ]
+    },
+    {
+        "category": "Landing Page",
+        "category_ru": "Лендинг страница",
+        "project_name": "Landing Page for ChatGPT Project in Telegram",
+        "project_name_ru": "Лендинг для проекта ChatGPT in Telegram",
+        "description": " Telegram bot for tracking health indicators. Written in Python.",
+        "description_ru": "Лендинг\nПодключена платёжная система \nПолный адаптив",
+        "link": "https://youtu.be/4E_1iXf6Wos",
+        "price": "350 $",
+        "general_photo": "/api/static/projects/12/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/12/1.jpeg",
+            "/api/static/projects/12/2.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "KAITORI",
+        "project_name_ru": "KAITORI",
+        "description": " Telegram bot for viewing reviews about fitness products. Written in Python.",
+        "description_ru": "Лендинг по покупке автомобилей с аукционов Японии, Китая, Кореи на WordPress",
+        "link": "https://www.youtube.com/watch?v=-lmIrcqmC64",
+        "price": "250 $",
+        "general_photo": "/api/static/projects/11/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/11/1.jpeg",
+            "/api/static/projects/11/2.jpeg",
+            "/api/static/projects/11/3.jpeg"
+        ]
+    },
+    {
+        "category": "Turnkey Websites",
+        "category_ru": "Сайты под ключ",
+        "project_name": "TMC AVTO",
+        "project_name_ru": "TMC AVTO",
+        "description": " Telegram bot for tracking energy consumption. Written in Python.",
+        "description_ru": "Сервис подбора автомобилей с аукционов Японии, Кореи и Китая.\nДанные об аукционах берутся напрямую из api\nВстроенный функционал расчёта пошлины и доставки автомобиля в любую точку России",
+        "link": "https://youtu.be/rh9KrJx7da0",
+        "price": "1 100 $",
+        "general_photo": "/api/static/projects/10/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/10/1.jpeg",
+            "/api/static/projects/10/2.jpeg",
+            "/api/static/projects/10/3.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "Grand Bazaar",
+        "project_name_ru": "Гранд Базар",
+        "description": "Online store for Turkish products with delivery across Russia. Developed on WordPress CMS. Mobile-friendly version.",
+        "description_ru": "Интернет-магазин турецких продуктов с доставкой по всей России.\nРазработан на cms WordPress\nАдаптированная мобильная версия",
+        "link": "https://www.youtube.com/watch?v=v6IYrpoTKcg",
+        "price": "550 $",
+        "general_photo": "/api/static/projects/8/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/8/1.jpeg",
+            "/api/static/projects/8/2.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "Marketplace for selling goods abroad on WordPress",
+        "project_name_ru": "Маркетплейс по продаже товаров за границей на WordPress",
+        "description": "A multilingual online store for selling clothes, jewelry, and home goods",
+        "description_ru": "Мультиязычный онлайн-магазин по продаже вещей, украшений, товаров для дома",
+        "link": "https://youtu.be/9PSAp864RTM?si=Kw2tY_d0VPF-PplM",
+        "price": "3150 $",
+        "general_photo": "/api/static/projects/7/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/7/1.jpeg",
+            "/api/static/projects/7/2.jpeg",
+            "/api/static/projects/7/3.jpeg"
+        ]
+    },
+    {
+        "category": "Online Stores",
+        "category_ru": "Интернет-магазины",
+        "project_name": "TwigOfSpirit",
+        "project_name_ru": "TwigOfSpirit",
+        "description": "Multilingual & multilingual, cross-browser store on WordPress with crypto payment gateway.",
+        "description_ru": "Мультиязычный &amp; мультивалютный, кроссбраузерный магазин на WordPress с криптоэкварингом.",
+        "link": "https://youtube.com/watch?v=OMNcmrnIUBQ",
+        "price": "450 $",
+        "general_photo": "/api/static/projects/5/general_photo.jpeg",
+        "gallery": [
+            "/api/static/projects/5/2.jpeg",
+            "/api/static/projects/5/3.jpeg",
+            "/api/static/projects/5/4.jpeg"
+        ]
+    }
+]

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+@theme {
+  --breakpoint-xss: 390px;
+  --breakpoint-xs: 480px;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE и Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .max-py-30px {
+    padding-top: min(6%, 30px);
+    padding-bottom: min(6%, 30px);
+  }
+
+  .screen-dvh {
+    @apply h-[100dvh];
+  }
+}
